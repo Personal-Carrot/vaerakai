@@ -59,6 +59,7 @@ El inventario fonético de Venakowa no incluye /c/ (el sonido /k/ ya lo cubre), 
 - Diccionario inverso (español → Vaerakai) una vez el vocabulario crezca más.
 - Proverbios/dichos marineros (baja prioridad, para pulir).
 - **Nombres propios de personajes:** la convención de formación ya quedó resuelta (ver sección III: nombre + *no hina* [progenitor] + *no* [raovaha]), y el nombre de ejemplo genérico de la gramática se reemplazó de *Caelan* a *Toleva*. Lo que sigue pendiente es decidir el nombre propio definitivo del Jarl del Mar de Bruma (y de otros personajes nombrados con nombres que no encajan en la fonología de Venakowa), que el usuario prefiere resolver más adelante.
+- **Préstamo *paiura* (desde Liavar / Ravun Nadhe):** la referencia cultural ya apunta a Liavar, pero el étimo visible sigue siendo «parjure», ajeno a la fonología del Ravun Nadhe. Cuando se desarrolle Ravun Nadhe, el préstamo debe reformularse con una forma propia de ese idioma (sílaba abierta, melódica), conservando la connotación de burla cariñosa / «caballerosidad de salón».
 
 ---
 
