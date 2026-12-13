@@ -1,5 +1,11 @@
 # Historial de cambios — Vaerakai
 
+## v5.11.2 — corrección editorial (2026-12-13)
+
+- Sustituye la referencia cultural a *Aurévale* por **Liavar**, el reino que habla Ravun Nadhe. *Aurévale* era un nombre provisional anterior a la existencia de Ravun Nadhe; la forma vigente remite al reino real.
+- Afecta a las tres menciones de la gramática: la nota sobre /p/ (*paiura*), la etimología de *paiura* y el contraste del rol de *luavahn*.
+- Sin cambios en la gramática de la lengua.
+
 ## v5.11.1 — limpieza editorial (2026-12-13)
 
 - Traslada a [`DECISIONES.md`](DECISIONES.md) las notas de desarrollo v2–v5, la antigua sección XVII y las notas editoriales inline.

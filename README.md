@@ -6,9 +6,9 @@ El idioma de Taur Vahn — marineros, pescadores y guerreros costeros.
 
 Este repositorio reúne la documentación de **Vaerakai**, el idioma de Taur Vahn, un pueblo costero cuya lengua refleja una forma de entender el mundo radicalmente distinta a cualquier otra en el continente. No posee, sino que teje. No firma, sino que sobrevive.
 
-- **Versión:** 5.11.1 — revisión editorial (2026-12-13)
+- **Versión:** 5.11.2 — revisión editorial (2026-12-13)
 - **Autor:** Personal-Carrot (alias VDcaldran · JustAWriter)
-- **Estado:** documento base, versión 5.11.1. La lengua sigue abierta: este repositorio recoge el estado actual, no un cierre definitivo.
+- **Estado:** documento base, versión 5.11.2. La lengua sigue abierta: este repositorio recoge el estado actual, no un cierre definitivo.
 
 ## Contenido
 

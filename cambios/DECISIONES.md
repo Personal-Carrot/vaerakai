@@ -4,7 +4,7 @@ Registro del proceso de revisión de Vaerakai. Este archivo reúne el material q
 
 La forma vigente es siempre la que aparece en [`GRAMATICA.md`](../GRAMATICA.md). Las entradas de este archivo explican cómo se llegó a ella y qué queda abierto; no autorizan formas sustituidas.
 
-- **Versión del documento:** 5.11.1
+- **Versión del documento:** 5.11.2
 - **Última revisión:** 2026-12-13
 - **Origen:** notas de desarrollo v2–v5, antigua sección XVII y notas editoriales inline de la gramática, trasladadas en la limpieza editorial de v5.11.1.
 
@@ -23,6 +23,10 @@ La forma vigente es siempre la que aparece en [`GRAMATICA.md`](../GRAMATICA.md).
 ---
 
 ## Correcciones incorporadas
+
+### `Aurévale` → `Liavar`
+
+*Aurévale* era un nombre provisional para el reino que habla Ravun Nadhe, usado antes de que esa lengua y su reino quedaran definidos. El reino real es **Liavar** («Tierra de Luz»), cuyo nombre formal y ceremonial es **Neval Liavnadhe adh Liavon** («El Valle Dorado del Sol»). Se sustituyeron las tres menciones de la gramática: la nota sobre /p/ (*paiura*), la etimología de *paiura* y el contraste del rol de *luavahn*. No cambia ninguna forma de la lengua.
 
 ### /s/ → /h/
 
