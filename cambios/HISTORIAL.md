@@ -1,8 +1,16 @@
 # Historial de cambios — Vaerakai
 
+## v5.11.1 — limpieza editorial (2026-12-13)
+
+- Traslada a [`DECISIONES.md`](DECISIONES.md) las notas de desarrollo v2–v5, la antigua sección XVII y las notas editoriales inline.
+- La gramática deja de incluir metadatos de proceso: conserva solo la descripción vigente de la lengua y las notas de uso.
+- Neutraliza las referencias a borradores en fonología, nombres propios, worldbuilding y notas del texto lírico.
+- Retira la marca «(v3)» del título de las especificaciones visuales de Venakowa.
+- Sin cambios en la gramática de la lengua.
+
 ## v5.11 — actualización mayor (2026-12-13)
 
-Actualiza la gramática al documento de trabajo v5.11. Las notas de desarrollo del propio documento detallan las entradas v2–v5 y las doce pasadas de revisión. Cambios principales:
+Actualiza la gramática al documento de trabajo v5.11. Las notas de desarrollo (v2–v5) y las doce pasadas de revisión quedan registradas en [`DECISIONES.md`](DECISIONES.md). Cambios principales:
 
 - Evidencialidad, indefinidos negativos y negación focalizada; cuantificadores, inclusivo/exclusivo, progresivo/habitual y nuevos apilados de TAM.
 - Causales, finales, consecutivas, concesivas, condicional contrafactual y discurso referido.
@@ -10,7 +18,7 @@ Actualiza la gramática al documento de trabajo v5.11. Las notas de desarrollo d
 - Vocabulario social y de parentesco ampliado; convención de nombre + patronímico + clan + título.
 - Venakowa: inventario de ~19 runas, ligaduras por legibilidad, puntuación completa y corrección de /s/ → /h/.
 - Sección XVI con un texto lírico extenso y notas sobre licencias poéticas.
-- Sección XVII actualizada con los pendientes vigentes.
+- Sección XVII con los pendientes vigentes (trasladada después a `DECISIONES.md`).
 
 El documento completo está en [`GRAMATICA.md`](../GRAMATICA.md).
 
@@ -27,6 +35,8 @@ El documento completo está en [`GRAMATICA.md`](../GRAMATICA.md).
 - Esta versión es un documento base: la lengua sigue abierta y se revisará en versiones posteriores.
 
 ## Pendientes para futuras versiones
+
+Los pendientes detallados y su estado viven en [`DECISIONES.md`](DECISIONES.md).
 
 - Diccionario y glosario completos en `referencia/`.
 - Notación numérica compacta en Venakowa.
