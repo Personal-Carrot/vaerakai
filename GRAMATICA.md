@@ -1,7 +1,7 @@
 # Vaerakai
 ### Idioma de Taur Vahn
 
-**Versión:** 5.11.2 · **Última revisión:** 2026-12-13 · Historial en [`cambios/HISTORIAL.md`](cambios/HISTORIAL.md); decisiones editoriales en [`cambios/DECISIONES.md`](cambios/DECISIONES.md).
+**Versión:** 5.11.3 · **Última revisión:** 2026-12-13 · Historial en [`cambios/HISTORIAL.md`](cambios/HISTORIAL.md); decisiones editoriales en [`cambios/DECISIONES.md`](cambios/DECISIONES.md).
 
 ---
 
@@ -36,7 +36,7 @@ Tres principios estructuran todo el idioma:
 
 No hay uvulares, faríngeas, africadas pesadas ni `/s/`. Las raíces que en otras lenguas llevarían ese sonido se realizan con /h/: *iha* (frío/miedo) y *hiru* (estar enfermo), como *hel* (h sustituye s ausente).
 
-**Nota sobre /p/:** consonante marginal pero **nativa** (no exclusiva de préstamos) — aparece en muy pocas raíces, ej. *pira* (calor/alegría) y *paiura* (préstamo de Liavar, burla cariñosa). No tiene un significado compartido asignado por regla, pero su rareza la hace perceptible: una palabra con /p/ "suena" ligeramente distinta al resto, y en el uso real ambas raíces existentes resultan tener connotaciones cálidas — coincidencia de uso, no regla del idioma.
+**Nota sobre /p/:** consonante marginal pero **nativa** (no exclusiva de préstamos) — aparece en muy pocas raíces léxicas, como *pira* (calor/alegría), y en unas pocas palabras gramaticales, como *pona* (atrás/después) y *pehu* (cómo). No tiene un significado compartido asignado por regla, pero su rareza la hace perceptible: una palabra con /p/ "suena" ligeramente distinta al resto. En la única raíz léxica que la conserva (*pira*) la connotación es cálida — coincidencia de uso, no regla del idioma.
 
 ### Vocales y diptongos
 
@@ -169,7 +169,7 @@ Esta excepción **no se generaliza** a otros compuestos: es exclusiva del par *w
 | **maoravahn** | maora + vahn | "Honor" — vínculo ganado al sobrevivir una tormenta juntos. Solo positivo. |
 | **waoravahn** | maoravahn + mutación simple (m→w) | Traidor, exiliado — grave, pero decible en discurso normal |
 | **waorafahn** | maoravahn + mutación en cascada (m→w, v→f) | Tabú máximo: forma exagerada de *waoravahn*, traición silenciosa tan completa que ni la palabra se sostiene intacta — casi nunca se dice |
-| **paiura** | de "parjure" (préstamo de Liavar) | Burla cariñosa, "pura caballerosidad de salón", sin daño real |
+| **foran** | *Voran* (juramento, Ravun Nadhe) + mutación v→f (ajenidad/hostilidad) | Juramento falso, que no ata — burla cariñosa, "pura caballerosidad de salón", sin daño real |
 
 ---
 

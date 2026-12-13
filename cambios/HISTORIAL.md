@@ -1,5 +1,12 @@
 # Historial de cambios — Vaerakai
 
+## v5.11.3 — préstamo *foran* (2026-12-13)
+
+- Sustituye el préstamo *paiura* («parjure», ajeno a Ravun Nadhe) por ***foran***, de *Voran* («juramento») + la mutación vaerakai v→f (ajenidad/hostilidad), el mismo eje que *vana* → *fana*.
+- Significado vigente sin cambio: burla cariñosa, «pura caballerosidad de salón», sin daño real. El sentido literal pasa a «juramento falso, que no ata».
+- Reescribe la nota sobre /p/: */p/* queda en la raíz léxica *pira* y en las palabras gramaticales *pona* y *pehu*.
+- En Ravun Nadhe se añade *Etholvoran* («sin juramento»), apodo despectivo liavar hacia los taurvahn, que da motivo al rebote irónico del préstamo.
+
 ## v5.11.2 — corrección editorial (2026-12-13)
 
 - Sustituye la referencia cultural a *Aurévale* por **Liavar**, el reino que habla Ravun Nadhe. *Aurévale* era un nombre provisional anterior a la existencia de Ravun Nadhe; la forma vigente remite al reino real.

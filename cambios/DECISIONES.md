@@ -4,7 +4,7 @@ Registro del proceso de revisión de Vaerakai. Este archivo reúne el material q
 
 La forma vigente es siempre la que aparece en [`GRAMATICA.md`](../GRAMATICA.md). Las entradas de este archivo explican cómo se llegó a ella y qué queda abierto; no autorizan formas sustituidas.
 
-- **Versión del documento:** 5.11.2
+- **Versión del documento:** 5.11.3
 - **Última revisión:** 2026-12-13
 - **Origen:** notas de desarrollo v2–v5, antigua sección XVII y notas editoriales inline de la gramática, trasladadas en la limpieza editorial de v5.11.1.
 
@@ -23,6 +23,12 @@ La forma vigente es siempre la que aparece en [`GRAMATICA.md`](../GRAMATICA.md).
 ---
 
 ## Correcciones incorporadas
+
+### *paiura* → *foran*
+
+El préstamo de Liavar ya apuntaba al reino correcto, pero su étimo visible, «parjure», era ajeno al Ravun Nadhe. Se sustituye por ***foran***, derivado de *Voran* («juramento») con la mutación vaerakai v→f (ajenidad/hostilidad), el mismo eje ya documentado en *vana* → *fana*. El sentido literal es «juramento falso, que no ata»; el uso sigue siendo la burla cariñosa, «pura caballerosidad de salón», sin daño real.
+
+El motivo cultural queda cerrado por los dos lados: en Ravun Nadhe, los liavar llaman *Etholvoran* («sin juramento») a los taurvahn; Vaerakai les devuelve el golpe llamando *foran* a su caballería de salón. Al retirarse *paiura*, */p/* queda en la raíz léxica *pira* y en las palabras gramaticales *pona* y *pehu*; la nota sobre /p/ se reescribe en consecuencia.
 
 ### `Aurévale` → `Liavar`
 
@@ -59,7 +65,7 @@ El inventario fonético de Venakowa no incluye /c/ (el sonido /k/ ya lo cubre), 
 - Diccionario inverso (español → Vaerakai) una vez el vocabulario crezca más.
 - Proverbios/dichos marineros (baja prioridad, para pulir).
 - **Nombres propios de personajes:** la convención de formación ya quedó resuelta (ver sección III: nombre + *no hina* [progenitor] + *no* [raovaha]), y el nombre de ejemplo genérico de la gramática se reemplazó de *Caelan* a *Toleva*. Lo que sigue pendiente es decidir el nombre propio definitivo del Jarl del Mar de Bruma (y de otros personajes nombrados con nombres que no encajan en la fonología de Venakowa), que el usuario prefiere resolver más adelante.
-- **Préstamo *paiura* (desde Liavar / Ravun Nadhe):** la referencia cultural ya apunta a Liavar, pero el étimo visible sigue siendo «parjure», ajeno a la fonología del Ravun Nadhe. Cuando se desarrolle Ravun Nadhe, el préstamo debe reformularse con una forma propia de ese idioma (sílaba abierta, melódica), conservando la connotación de burla cariñosa / «caballerosidad de salón».
+- **Préstamo *paiura* (desde Liavar / Ravun Nadhe):** ~~la referencia cultural ya apunta a Liavar, pero el étimo visible sigue siendo «parjure», ajeno a la fonología del Ravun Nadhe. Cuando se desarrolle Ravun Nadhe, el préstamo debe reformularse con una forma propia de ese idioma (sílaba abierta, melódica), conservando la connotación de burla cariñosa / «caballerosidad de salón».~~ **Resuelto en v5.11.3:** el préstamo pasa a ser ***foran***, de *Voran* («juramento») + la mutación vaerakai v→f (ajenidad/hostilidad), el mismo eje que *vana* → *fana*. El étimo «parjure» desaparece. En Ravun Nadhe se añade *Etholvoran* («sin juramento») como apodo despectivo liavar hacia los taurvahn, que da motivo al rebote irónico: Vaerakai devuelve «juramento falso» al llamar *foran* a la caballería de salón.
 
 ---
 
