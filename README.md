@@ -6,15 +6,15 @@ El idioma de Taur Vahn — marineros, pescadores y guerreros costeros.
 
 Este repositorio reúne la documentación de **Vaerakai**, el idioma de Taur Vahn, un pueblo costero cuya lengua refleja una forma de entender el mundo radicalmente distinta a cualquier otra en el continente. No posee, sino que teje. No firma, sino que sobrevive.
 
-- **Versión:** 1.0 — documento base (2026-12-07)
+- **Versión:** 5.11 — documento base actualizado (2026-12-13)
 - **Autor:** Personal-Carrot (alias VDcaldran · JustAWriter)
-- **Estado:** documento base, versión 1.0. La lengua sigue abierta: este repositorio recoge el estado actual, no un cierre definitivo.
+- **Estado:** documento base, versión 5.11. La lengua sigue abierta: este repositorio recoge el estado actual, no un cierre definitivo.
 
 ## Contenido
 
 | Archivo / carpeta | Descripción |
 |---|---|
-| [`GRAMATICA.md`](GRAMATICA.md) | Documento principal. Filosofía, fonología, mutación inicial, banco de raíces, préstamos de Thamunrash, sintaxis VSO, evidencialidad, posesión y relativas, preguntas, y los sistemas de escritura. |
+| [`GRAMATICA.md`](GRAMATICA.md) | Documento principal. Filosofía, fonología, mutación inicial, banco de raíces, préstamos de Thamunrash, sintaxis VSO, evidencialidad, posesión y relativas, preguntas, los sistemas de escritura y un texto lírico de muestra. |
 | `escritura/` | Los registros: `venakowa_v3.svg` (runas talladas), `venalua_sistema_completo.svg` (señales de vela), `lua_sistema_completo.svg` (tejido como memoria) y `ejemplo de escritura.webp` (muestra de Venakowa). El abjad thamunar se describe en la gramática; no tiene lámina propia. |
 | `referencia/` | Diccionario y glosario en construcción. Por ahora, el léxico vivo está en `GRAMATICA.md`. |
 | `cambios/` | Historial de revisiones. |

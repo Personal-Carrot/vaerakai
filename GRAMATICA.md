@@ -1,8 +1,15 @@
 # Vaerakai
+### Idioma de Taur Vahn (Taur Vahn) — Notas de desarrollo
 
-**Versión:** 1.0 — documento base · **Última revisión:** 2026-12-07 · Historial en [`cambios/HISTORIAL.md`](cambios/HISTORIAL.md).
+**v2** — añade evidencialidad (*vena/vana*), indefinidos negativos (interrogativos multifuncionales) y negación focalizada (*kena... tae*).
 
-> Documento base de trabajo. La lengua sigue abierta: esta versión fija el estado actual, no un cierre definitivo.
+**v3** — añade cuantificadores (*rota, moli, loni, ohavona*, reduplicación distributiva), también/tampoco (*hea*), conectores discursivos de texto (*pona ma, ma, loa* en posición inicial), fórmulas de contacto social (*ria, vaer mau, hena, loi*), y una regla de diseño sobre /w/ inicial en raíces nuevas.
+
+**v4** — añade inclusivo/exclusivo (*nira na toi* / *nira kena toi*), aspecto progresivo/habitual (*e e*, *wai taur*, *taur moli*), exhortativo, optativo (formalización de *hia + mo*), mirativo/exclamativo (*va!*), causales/finales/consecutivas/concesivas (*loa mo / na mo / re mo / faer mo*), condicional contrafactual, "es decir" (*Ta,*), y la nota sistémica sobre desambiguación por elemento siguiente.
+
+**v5** — auditoría cruzada (Kimi): aclara orden de posesivo íntimo y desambiguación pasiva/*loa* (sin gramática nueva), declara *vona/korana* como clasificadores culturales y cierra el punto, añade aproximación numérica (*korana moli / korana lao*), distingue optativo impersonal (*rohi* solo) de desiderativo personal (*hia + mo*), corrige la inconsistencia de interrogación directa (forma neutral in-situ + variante enfática cleft con *ta*), y añade acuerdo formal de consejo (*E lua ni*, registro restringido al *matavahn*). **Segunda pasada:** matiza fuerza del imperativo (*voa/rohi* antepuestos), declara ausencia de concordancia de número en demostrativos/adjetivos/posesivos, distingue fuente de *vana* (tradición vs. rumor) vía *loa* pospuesto, nota las respuestas elípticas como pragmática libre, y establece orden preferente (no rígido) de adjuntos preposicionales múltiples por cercanía semántica al verbo, con inversión libre en habla narrativa. **Tercera pasada:** corrige inconsistencia de TAM en el comparativo de superioridad, establece orden de adjetivos apilados (objetivo→evaluativo), declara la ausencia de "cuál" como decisión filosófica deliberada (resuelta por yuxtaposición de opciones con *lei*), añade "ni...ni" (negación + *lei*) y "ambos" (*noi rota*), y permite elisión opcional (no obligatoria) del sujeto correferente en cláusulas coordinadas. **Cuarta pasada (auditoría Kimi):** nominalización de eventos vía *mo* sin TAM propio (distingue de imperativo por posición: raíz vs. embebido), extiende *ko* a subcláusulas para interrogación polar indirecta ("si... o no"), y formaliza discurso referido verbatim con *vana* como verbo matriz (vs. discurso adaptado con *marau* y desplazamiento pronominal natural). **Quinta pasada (auditoría Kimi, cont.):** establece agrupamiento por defecto a la derecha para genitivos encadenados (con repetición del núcleo para forzar lectura izquierda), añade conteo numérico de eventos (*taur* como sustantivo de ocurrencia, "N veces"), generaliza verbalización de sustantivos por posición (verbo soporte sin morfología nueva), fija posición de interrogativos de adjunto (*pehu* pospuesto, *mana/aheita* al final), y nota los condicionales con consecuente omitido como pragmática libre. **Sexta pasada (auditoría Kimi, cont.):** añade progresivo pasado (*ua e*, apilado composicional, distinto de la reduplicación de *e e*) y extiende la regla de aplanamiento bajo negación a tres lecturas; declara la distinción espontáneo/pasiva-impersonal resuelta por *loa* + causa natural vs. persona (se descartó la mutación m↔w por colisión léxica con *wona* "copa" y por choque temático con su carga de traición/disolución); y añade "hasta que" (*taime* + negación, ambigüedad deliberada con "mientras no"). **Séptima pasada (auditoría Kimi, cont.):** añade ventivo/andativo (*re tei* / *re lou*, evita *mata/pona* por colisión con su lectura pospuesta ya establecida), grados de certeza epistémica en el inferencial (*vena-vena* fuerte, *vena rohi* débil — evita reduplicar el verbo de acción, explícitamente no productivo), conativo distinguido por TAM (*ua voa* = intento puntual vs. *e voa* = capacidad genérica, evitando la ambigüedad de reusar la forma idéntica), inceptivo/egresivo (*raka/mehe* pospuestos, generalizando la metáfora mareal a cualquier proceso), y "de hecho" con *ea* antepuesto a cláusula completa (mismo patrón que el mirativo *va!*). **Octava pasada (auditoría Kimi, cont.):** añade pluscuamperfecto (*ua ua*, reduplicación icónica), durativo/continuativo (*taur* pospuesto al verbo, distinto del conteo antepuesto), converbo/adverbialización (*mo* sin TAM al frente del enunciado, tercera posición distinta de nominalización e imperativo), distinción restrictiva/explicativa en relativas (pausa opcional ante *ta*), y declara como decisiones deliberadas (no huecos) la ausencia de serialización verbal, voz aplicativa dedicada y clíticos pronominales átonos; confirma el uso pronominal independiente de demostrativos/interrogativos y la resolución estático/dinámico por clase de verbo. **Novena pasada (auditoría Kimi, cont.):** añade ideófonos como dominio léxico abierto (reduplicación fonoestésica libre), etiquetas de pregunta (*ko* pospuesto, distinto en posición de *ko* inicial), periodicidad temporal (conteo de eventos + distributivo por reduplicación compuestos), y doble negación como afirmación universal (distingue concordancia intra-cláusula de composición inter-cláusula a través de *ta*). **Décima pasada (auditoría Kimi, cont.):** añade prospectivo/inminencia (*e ka*, tercer apilado de TAM junto a *ua ka* y *ua e*), relativas libres/headless (*oha ta* / *iwa ta* como cabeza genérica), formaliza el jussivo (*hia + mo* + sujeto 3ª persona como categoría propia) y cierra el semelfactivo como innecesario, añade intensificador moderado (*loni* pospuesto a adjetivo, escalón entre positivo y reduplicación extrema), verifica secuencia de tiempos entre pluscuamperfecto y *mata mo*, y corrige dos referencias obsoletas a "de hecho" como pendiente (ya resuelto con *ea* desde la séptima pasada). **Deliberadamente dejados fuera** (ya decibles con herramientas existentes, sin necesitar regla dedicada): adverbiales de resultado ("tan...que"), comparación de cláusulas, y adverbiales de lugar puras — para no sobrecargar el idioma de excepciones donde el contexto, la perífrasis o el refrán cultural ya resuelven el caso. **Undécima entrada:** añade primer texto lírico extenso (sección XVI, nueva) como muestra de uso narrativo/poético completo — corrige el único error real detectado (genitivo *no* omitido en *noa ni/ia*) y anota las licencias líricas deliberadas (verbos sin TAM, evidencial doblado como intensificación litúrgica opcional, aposición sin cabeza) como registro válido de verso, distinto de la prosa formal. **Duodécima pasada:** distingue *ite* (registro cotidiano/directo) de *taur moli* (registro formal/narrativo) para "a veces", ambos válidos sin diferencia semántica; cierra el hueco de puntuación en Venakowa — pausa gramatical escrita vía glotal duplicado (*' '*, reduplicación icónica, cubre restrictiva/explicativa, aposición y foco de *tae*), límite de palabra como espacio en blanco (sin símbolo nuevo), punto final/de episodio (**┼**, cruz de 4 brazos, sin colisión con el diptongo *ie*) y coma de enumeración (**├**, listas prácticas), dejando **┤** reservado sin uso definido; y formaliza la regla de lectura de Venakowa (eje primario consonante→vocal de abajo a arriba, eje secundario de resolución de diptongos altos por economía de espacio). **Corrección de ligaduras (v3, cotejo con SVG de referencia):** reemplaza el criterio de frecuencia ("solo ae, ai, oa") por uno de legibilidad geométrica — ligadura válida para 11 diptongos (fusión en ángulo recto, gancho o anidado), inválida para *ai*/*ia* (punto + vertical, sin fusión real posible); completa la tabla de diptongos a los 13 pares existentes. **Mutación en cascada (excepción cerrada):** formaliza *waoravahn* (mutación simple, "traidor/exiliado", decible) frente a *waorafahn* (mutación en cascada m→w + v→f, tabú máximo, casi insulto ritual) — antes una sola forma con doble mutación no documentada como regla; ahora dos grados explícitos sobre la misma raíz, excepción exclusiva de este par. **Nota obsoleta corregida:** "año" en Deixis temporal decía "pendiente", pero ya estaba resuelto como *taurlewa* en la sección Calendario, más abajo — se reemplaza por referencia cruzada. **Fusión de secciones duplicadas:** las dos secciones "El oficio: *luavahn*" (probablemente dos versiones que nunca se integraron) se unen en una sola — el contenido de "protocolo del hilo" pasa a ser un párrafo dentro de la sección del *korakela*, donde tiene más sentido narrativo, sin perder información. **Segunda nota obsoleta corregida:** *kowai* (vergüenza) en la sección Emociones describía la escala de deshonra colectiva como "futuro escalón" sin definir, pero ya estaba resuelta como *kowaivahn*/*waorafahn* en la sección X (que además aparece antes en el documento) — se reemplaza por referencia cruzada. **Revisión profunda (cotejo de vocabulario y ejemplos largos):** corrige orden sujeto-objeto invertido en la oración de máxima recursión genitiva (sección XII, *rama* se mueve al final); formaliza en sección VIII la regla de obligatoriedad de *no* en posesión con sustantivo pleno (citada desde XVI pero nunca escrita), con excepción explícita para el modismo *X velu (Y)*; corrige tres errores de traducción aproximada en el texto lírico (sección XVI): *tama* ("comeremos", no "pescaremos"), *hou thuli* ("le ladran a mi/su perro querido", preservando la mutación de cercanía, no "ladran como perro"), y *ren-ren* ("destaca, es excepcional" — su modismo ya establecido en Halagos — no "en peligro extremo", que además desentonaba con el tono celebratorio de la estrofa). **Justificación estructural de *no*:** se añade a la sección VIII el porqué de su obligatoriedad — sin marcas de caso ni concordancia (aislante, roles solo por posición), omitir *no* haría indistinguible la posesión de dos argumentos sueltos, el mismo tipo de ambigüedad que causó el error de *rama* en la sección XII; la excepción de *velu* no lo contradice por ser clase cerrada y no productiva. **Fonema sin grafema, cerrado:** */p/* (marginal pero nativa, confirmada en *pira*, palabra de alta frecuencia) no tenía runa asignada en Venakowa pese a estar en uso activo — se añade **P** a la Familia 2 (oclusivas) como cruce simple sin entrelazar ("el chispazo", coherente con *pira*), inventario actualizado a ~19 runas; de paso se corrige una segunda mención obsoleta de la regla vieja de ligaduras (solo *ae/ai/oa*) que había quedado sin actualizar en la introducción del inventario. **Expansión de vocabulario social:** añade *waevaha* (amigo/a, wae+vaha) como quinto tipo de vínculo junto a *raovaha/korana/maoravahn/rohe*; añade *tea noi* (gemelo/a) y *tea mata* (hermano/a mayor) al parentesco; establece convención de apellido (*[nombre] no [raovaha]*, sin sufijo nuevo) y marca los nombres propios en sí como pendiente (Venakowa no tiene /c/, *Caelan* de los ejemplos previos no encaja y se revisará aparte); extiende fórmulas sociales con saludo por período horario (*Ria* + período), buen provecho/brindis (exhortativo reciclado, *Tama nira!* / *Tavi nira!* / *¡Tamavahn!*), y declara "bienvenido" deliberadamente sin fórmula fija. **Auditoría externa (DeepSeek), corrección de /s/:** *isa* ("frío/miedo") y *siru* ("estar enfermo") violaban la prohibición fonológica absoluta de /s/ — corregidas a *iha* y *hiru*, siguiendo el mismo patrón histórico ya documentado en *hel* ("h sustituye s ausente"); actualizadas las cinco apariciones en el documento (fonología, obligatoriedad de *no*, tabla de emociones, banco de raíces de salud, ejemplos). **Punto 2:** corrige orden de *kena* en el condicional contrafactual (*"ua ka kena aru"* → *"kena ua ka aru"*) — contradecía la regla fija dicha dos líneas antes en la misma sección; añade nota explícita de que *kena* precede el bloque TAM completo, apilado o simple, tratándolo como una sola unidad posicional. **Punto 3:** corrige *"Kora tae, ua mona ia"* → *"Kora tae, ua mona"* — con *ia* explícito, *tae* no altera el VSO de la cláusula principal, así que *ia* es un sujeto normal ("él/ella rompió algo"), no un resuntivo del elemento topicalizado; la lectura agentless correcta usa la pasiva por omisión de sujeto ya establecida (sección "Pasiva"), no un pronombre. Añade nota aclarando cuándo sí correspondería un sujeto expreso. **Punto 4:** marca *vaha/waha* como irregularidad lexicalizada, no un tercer eje de mutación — v↔w no es k↔h/t↔th ni v↔f/m↔w; corrige las dos citas que lo llamaban erróneamente "mutación suspendida" (mecanismo distinto y ya definido) por "irregularidad lexicalizada". **Punto 5:** corrige TAM de *"Noi taur e aru ni"* (presente) a *"Noi taur ua aru ni"* (pasado), coherente con su traducción "Navegué dos veces" — actualizado en ambas apariciones. **Nombre de ejemplo reemplazado y apellido ampliado:** *Caelan* (nombre de ejemplo usado en toda la gramática, sin encaje fonológico por la /c/) se reemplaza por **Toleva** en las ~25 apariciones de la sección III en adelante — nombre de ejemplo neutro, no el nombre definitivo de ningún personaje del mundo narrativo, que queda pendiente aparte (sección XVII). De paso se formaliza un tercer nivel de identificación formal, el patronímico/matronímico, reutilizando *hina* (hijo/hija) encadenado al genitivo ya existente: **[nombre] *no hina* [progenitor] *no* [raovaha]** — sin morfología nueva, mismo patrón que la cadena de parentesco de la sección XII, útil para desambiguar entre miembros de un mismo clan grande. **Corrección y título de liderazgo:** el clan de ejemplo usado junto a Toleva se corrige de *Kaiuathaur* (que en realidad es el nombre proto-vaerakai de un Tetrarca, sección VII — nunca debió usarse como *raovaha*) a *Vaeravaha*; se añade **taurvaara** ("Jarl, jefe de jefes," extendiendo el sufijo ya productivo *-vaara* de *raovaara*/*koravaara* de un clan a toda la nación) y **Taurvaha** (la gente de la marea como identidad colectiva, no un clan de sangre de nadie) — el título se añade al nombre completo sin sustituir el clan de sangre propio de quien lo ostenta; se marca como aposición con la pausa gramatical ya establecida (*Toleva, taurvaara*), no con *no* — la cadena completa (nombre + patronímico + clan + título) queda como registro ceremonial excepcional, no como la forma habitual de nombrar a alguien.
+
+---
 
 ## I. Filosofía del Vaerakai
 
@@ -33,7 +40,7 @@ Tres principios estructuran todo el idioma:
 | Oclusivas (limitadas) | t, k (b/d marginales, casi solo préstamos) | Sin labializadas, sin africadas |
 | Glotal | ' | Transición suave entre vocales, no es "pausa ritual" |
 
-No hay uvulares, faríngeas, africadas pesadas ni `/s/`.
+No hay uvulares, faríngeas, africadas pesadas ni `/s/`. **Corrección:** dos raíces (*isa*, *siru*) violaban esta regla en borradores previos — corregidas a *iha* y *hiru*, siguiendo el mismo patrón histórico ya documentado en *hel* ("h sustituye s ausente").
 
 **Nota sobre /p/:** consonante marginal pero **nativa** (no exclusiva de préstamos) — aparece en muy pocas raíces, ej. *pira* (calor/alegría) y *paiura* (préstamo de Aurévale, burla cariñosa). No tiene un significado compartido asignado por regla, pero su rareza la hace perceptible: una palabra con /p/ "suena" ligeramente distinta al resto, y en el uso real ambas raíces existentes resultan tener connotaciones cálidas — coincidencia de uso, no regla del idioma.
 
@@ -68,9 +75,7 @@ La consonante inicial de una raíz cambia para marcar la **relación social/emoc
 |---|---|---|---|
 | Cercanía / calidez | k↔h, t↔th | "mi/nuestro", íntimo, conocido | *kora* (un casco) → *hora* (mi barco) |
 | Distancia / hostilidad | v↔f | ajeno, hostil, externo | *vaara* (guardián) → *faara* (vigía enemigo) |
-| Disolución / traición íntima | m↔w | un vínculo de sangre/kin que se "escurrió" | *maoravahn* → *waorafahn* |
-
-> **Nota sobre *waorafahn*:** la forma conserva una doble marca fósil (m→w inicial y v→f interna). La mutación productiva sigue siendo solo inicial; *waorafahn* es una lexicalización única del tabú máximo, no un patrón aplicable a otras raíces.
+| Disolución / traición íntima | m↔w | un vínculo de sangre/kin que se "escurrió" | *maoravahn* → *waoravahn* (traidor/exiliado — grave, pero decible); forma en cascada → *waorafahn* (ver regla de mutación en cascada, más abajo) |
 
 Las **formas arcaicas** (ej. *vahn* en vez de *vaha*) se reservan para conceptos que "pesan": nación, ética, dioses. Es el equivalente Vaerakai a los registros formales de Thamunrash, pero el eje es "antiguo/sagrado vs. cotidiano" en vez de "formal vs. mercado".
 
@@ -107,6 +112,18 @@ La mutación productiva también puede aplicarse a nombres propios — cuando oc
 - **Cercanía (k↔h, t↔th)** sobre un nombre propio = término de cariño entre familia muy cercana o pareja. Si alguien se llama *Kora*, llamarla *Hora* es como decir "mi querida Kora" — la misma gramática que convierte "un barco" en "mi barco querido", aplicada a una persona.
 - **Hostilidad/disolución (v↔f, m↔w)** sobre un nombre propio = declaración social fuerte, casi una ruptura pública — dejar de usar el nombre real de alguien para marcar enemistad o distancia deliberada. No requiere regla nueva: es la misma mutación productiva aplicada a un dominio donde normalmente no se usa, y por eso *llama la atención* cuando ocurre.
 
+**Apellido — sin sufijo fijo, tres niveles de registro:** no existe una forma morfológica de "apellido" — todo se construye con el genitivo *no* ya establecido (sección VIII), sin gramática nueva:
+
+- Cotidiano: solo el nombre de pila — *Toleva*.
+- Semi-formal (presentarse ante un extraño, identificar tripulación): **[nombre] *no* [raovaha]** — *Toleva no Vaeravaha* = "Toleva del clan Vaeravaha".
+- Formal/legal (contratos, ante el *matavahn*, disputas de herencia o clan — cuando un clan grande necesita desambiguar entre sus propios miembros): **[nombre] *no hina* [progenitor] *no* [raovaha]** — *Toleva no hina Nairu no Vaeravaha* = "Toleva, hijo/a de Nairu, del clan Vaeravaha". Reutiliza *hina* (hijo/hija, ya en el banco de raíces) encadenado igual que la cadena de parentesco de la sección XII — sin marcar género del progenitor, el mismo patrón sirve para línea paterna o materna según quién tenga más peso social en cada familia.
+
+**Taurvaara — título de liderazgo supremo, distinto del clan de sangre:** extiende el sufijo ya productivo *-vaara* (visto en *raovaara* "jefe de clan" y *koravaara* "capitán") a *taur*, dando **taurvaara** — no el jefe de un *raovaha* de sangre, sino el reconocido en conjunto por todos los *raovaha* de Taur Vahn: "jefe de jefes," coherente con la falta de estructura centralizada (preside por cercanía y consenso, no por administración — el mismo espíritu que *tamavahn*). Se usa con **Taurvaha**: no un clan de sangre de nadie en particular, sino el nombre colectivo de "la gente de la marea" como un todo — la misma raíz que ya nombra a la nación (*Taur Vahn*), aquí como identidad compartida, no como linaje. El título se **añade** al nombre completo, nunca lo reemplaza — quien ostenta el título sigue perteneciendo a su propio *raovaha* de sangre, como cualquiera.
+
+**El título no es apellido, es aposición:** un título de liderazgo (*taurvaara*, o cualquier otro rol: *koravaara*, *luavahn*) no se encadena al nombre con *no* — no es posesión, es identificación de rol. Se marca como aposición explicativa, con la misma pausa gramatical ya establecida (glotal duplicado *' '*, sección VIII, la misma que distingue *Oha ta e kira koravaara, noa tei*): **Toleva, taurvaara.** — "Toleva, el Jarl" (la aposición reformula quién es Toleva, no lo posee). La cadena completa de nombre + patronímico + clan + título (*Toleva no hina Nairu no Vaeravaha, taurvaara no Taurvaha*) es registro ceremonial excepcional — una proclama, un tratado entre naciones, una inscripción — no el habla cotidiana ni siquiera la identificación formal ordinaria, que normalmente se queda en el nombre solo o en nombre + clan.
+
+**Nombres propios en sí — parcialmente resuelto:** el inventario fonético de Venakowa no incluye /c/ (el sonido /k/ ya lo cubre), así que *Caelan*, usado antes en los ejemplos de este documento, no encajaba con la ortografía nativa. Se reemplazó por **Toleva** en todos los ejemplos gramaticales de aquí en adelante — un nombre de ejemplo neutro, no necesariamente el nombre definitivo de ningún personaje del mundo narrativo, que queda pendiente de decidirse aparte (ver sección XVII).
+
 ### Mutación suspendida (uso pragmático)
 
 La forma base es el **default no marcado**; la mutación es la forma **marcada**. Esto permite que la *ausencia* de mutación donde se esperaría también comunique algo — la gramática no decide el significado, el contexto sí:
@@ -115,6 +132,15 @@ La forma base es el **default no marcado**; la mutación es la forma **marcada**
 - **Usar la forma base en público sobre algo íntimo** = **registro neutral** — no toda intimidad se airea ante otros; sin carga emocional añadida.
 
 La diferencia entre ambas lecturas la da la situación narrativa, no la gramática — es una herramienta dramática, no una ambigüedad sin resolver.
+
+### Mutación en cascada (excepción cerrada)
+
+La regla general muta **solo la consonante inicial** de la raíz (restricción fonológica, arriba). Existe una única excepción deliberada: cuando un compuesto nombra el **colapso total** de un vínculo de *maoravahn*, puede mutar **todas** las consonantes del compuesto que tengan eje disponible, no solo la inicial — la forma de la palabra se derrumba en paralelo al vínculo que nombra. Esto da dos grados sobre la misma raíz, no una sola forma:
+
+- **waoravahn** (mutación simple, solo inicial: m→w) — "traidor, exiliado". Título grave, pero decible; se usa para nombrar el hecho o a la persona en discurso normal.
+- **waorafahn** (mutación en cascada: m→w **y** v→f) — la forma exagerada, casi insulto ritual. Traición silenciosa tan completa que ni la propia palabra se sostiene intacta. Tabú máximo — casi nunca se pronuncia, y cuando ocurre es una declaración social del peso más alto posible (comparable a maldecir a alguien).
+
+Esta excepción **no se generaliza** a otros compuestos: es exclusiva del par *waoravahn/waorafahn*, precisamente porque su rareza gramatical refuerza la rareza/gravedad social de lo que nombra. Acuñar una segunda palabra con mutación en cascada sin esa misma carga cultural diluiría el recurso.
 
 ---
 
@@ -131,7 +157,7 @@ La diferencia entre ambas lecturas la da la situación narrativa, no la gramáti
 | **kora / hora** | embarcación, casco / mi barco | Eje k↔h |
 | **maora** | tormenta (grave) | Antes "mara" |
 | **hel** | refugio, bahía | h sustituye s ausente |
-| **vaha / waha** | gente, persona / "tipo resbaloso" | — |
+| **vaha / waha** | gente, persona / "tipo resbaloso" | irregularidad lexicalizada, **no** un eje productivo — v↔w no es ninguno de los dos ejes reales (k↔h/t↔th cercanía, v↔f/m↔w disolución); par fijo, cerrado, memorizado como cualquier otro par léxico no derivado |
 | **vahn** | gente/pueblo (forma arcaica, pesada) | Reservada para nombres de nación, dioses, vínculos sagrados |
 | **haaro** | roca, diente de arrecife | Antes "kor/korr" |
 | **huara** | ola rota, espuma, fuego de tormenta (rayo) | Antes "brann" |
@@ -147,7 +173,8 @@ La diferencia entre ambas lecturas la da la situación narrativa, no la gramáti
 | **raovaha** | rao + vaha | Clan/tribu — pertenencia amplia, de linaje |
 | **korana** | kora (extendido) | Equipo, tripulación — agrupación temporal y funcional |
 | **maoravahn** | maora + vahn | "Honor" — vínculo ganado al sobrevivir una tormenta juntos. Solo positivo. |
-| **waorafahn** | maoravahn + doble marca fósil (m↔w + v↔f) | Tabú máximo: traición silenciosa de alguien que tenía *maoravahn* y lo abandonó sin ruptura visible |
+| **waoravahn** | maoravahn + mutación simple (m→w) | Traidor, exiliado — grave, pero decible en discurso normal |
+| **waorafahn** | maoravahn + mutación en cascada (m→w, v→f) | Tabú máximo: forma exagerada de *waoravahn*, traición silenciosa tan completa que ni la palabra se sostiene intacta — casi nunca se dice |
 | **paiura** | de "parjure" (préstamo de Aurévale) | Burla cariñosa, "pura caballerosidad de salón", sin daño real |
 
 ---
@@ -188,7 +215,7 @@ Cuatro escrituras, cuatro actitudes hacia la información y la distancia: lo aje
 
 ### Venakowa — sistema rúnico
 
-**Inventario (~18 runas):** 13 consonánticas (k, t, v, m, h, th, f, w, n, l, r, y, ') + 5 vocálicas (a, e, i, o, u). Diptongos = secuencia de runas vocálicas; ligaduras opcionales solo para *ae/ai/oa* (uso informal/rápido), de forma claramente diacrítica para no confundirse con consonantes simples.
+**Inventario (~19 runas):** 14 consonánticas (k, t, p, v, m, h, th, f, w, n, l, r, y, ') + 5 vocálicas (a, e, i, o, u). Diptongos = secuencia de runas vocálicas; ligaduras opcionales para 11 de los 13 diptongos por legibilidad geométrica (ver "Venakowa — puntuación" más abajo para la regla completa; *ai*/*ia* quedan sin ligadura).
 
 **Trazo:** solo líneas rectas, ángulos de 90°/45° — apto para tallar con cuchillo en madera. La lengua suena fluida y abierta, pero se escribe de forma angular y directa: la dureza que no está en la voz aparece en el cuchillo sobre la madera.
 
@@ -213,7 +240,7 @@ Esto hace que la gramática sea visible en la escritura: ver *hora* tallado es v
 
 **Familia 1 — nasales y líquidas (m, n, l, r):** ángulo único de 90°, cuatro orientaciones distintas. M = ángulo con vértice arriba (ola que sube). N = ángulo con vértice abajo (ola que cae). L = ángulo recto con trazo horizontal prolongado. R = ángulo con trazo doble asimétrico. La orientación + asimetría las distingue incluso con desgaste de tallado.
 
-**Familia 2 — oclusivas (k, t):** ángulos de 45° enfrentados — "olas chocando". K = doble X entrelazada (choque denso). T = rombo chato (dos ángulos opuestos, más abierto). Visualmente más "sólidas" que Familia 1.
+**Familia 2 — oclusivas (k, t, p):** ángulos de 45° enfrentados — "olas chocando". K = doble X entrelazada (choque denso, repetido). T = rombo chato (el choque que se abre en dos ángulos opuestos). P = cruce simple, un solo aspa sin entrelazar (el chispazo mínimo, un único punto de contacto — coherente con */p/* como la oclusiva más marginal, y con *pira* como raíz nativa que nombra ese mismo chispazo/calor puntual). Visualmente más "sólidas" que Familia 1.
 
 **Familia 3 — fricativas y aproximantes (v, f, th, h, w, y):** ángulo de 90° + un trazo tangente extra. V = ángulo con palo central vertical. F = ángulo con raya horizontal. TH = ángulo con raya horizontal + palo central (combina V y F). H = ángulo con dos trazos laterales descendentes (alas). W = dos proas separándose con línea base punteada (gaviota estilizada — no imita la W latina). Y = ángulo invertido colgante con anzuelo perpendicular desde el vértice (no imita la Y latina).
 
@@ -362,7 +389,7 @@ Un barco de Taur Vahn lleva tres sistemas visuales simultáneos: ***koralua*** (
 
 ## VI. El sistema de *lua* (tejido como memoria)
 
-El *lua* funciona como lenguaje visual paralelo: información persistente que cualquiera puede "leer" — el equivalente textil al Zareph'Shai caligráfico de Thamunrash.
+El *lua* funciona como lenguaje visual paralelo: información persistente que cualquiera puede "leer" — el equivalente textil al Zareph'Rshai caligráfico de Thamunrash.
 
 ![Sistema de lua: tejido como memoria](escritura/lua_sistema_completo.svg)
 
@@ -431,9 +458,7 @@ Figura dentro de cada *raovaha* que teje y mantiene estos patrones — rol espir
 - **koralua** — la *lua* colectiva de un navío específico: su propia "tripulación a través del tiempo", incluso si la tripulación humana cambia por completo. Un barco con *koralua* rica es uno que "ha sido navegado por mucha gente que importó".
 - **Trinkets individuales — *ehana*** (eha + sufijo -na): para el resto de personas cercanas, objetos con valor único y personal, no necesariamente *lua*. Confirmado.
 
-### El oficio: *luavahn* y el protocolo del hilo
-
-El *luavahn* es quien **teje/cose** el hilo de continuidad en la *raovahalua* o *koralua* — es el oficiante del *korakela*, no necesariamente el heredero. Quien *recibe* el hilo (el destinatario en vida) es decisión exclusiva de la persona moribunda.
+**Protocolo del hilo:** el *luavahn* es quien **teje/cose** el hilo de continuidad en la *raovahalua* o *koralua* — es el oficiante del *korakela*, no necesariamente el heredero. Quien *recibe* el hilo (el destinatario en vida) es decisión exclusiva de la persona moribunda.
 
 ### Borrado y permanencia (los tres sistemas)
 
@@ -442,6 +467,7 @@ El *luavahn* es quien **teje/cose** el hilo de continuidad en la *raovahalua* o 
 | Abjad thamunar | Se anula con un nuevo sello |
 | Venakowa | Se regraba |
 | Lua | No se borra sin consecuencia — cortar un hilo sin ritual es, en sí mismo, un acto cercano a *waorafahn* |
+
 
 ---
 
@@ -501,7 +527,7 @@ El TAM de tres partículas queda intacto; dos lecturas adicionales se resuelven 
 > **Ua ua aru ni, ma ua ora maora.** — "Había navegado, y llegó la tormenta." (mismo recurso de coordinación con *ma* ya usado para el progresivo pasado, sin necesitar palabra para "cuando")
 
  Misma pausa obligatoria que en *e e*: dos /a/ finales-e-iniciales adyacentes e idénticas arriesgan fundirse — *ua (pausa) ua*.
-- **Durativo/continuativo** ("seguí navegando tres días", "sigue lloviendo"): numeral + **taur** (ya existente para conteo de eventos) **pospuesto al verbo**, en vez de antepuesto — la posición decide la lectura: antepuesto (*Noi taur e aru ni*) cuenta ocasiones distintas ("dos veces"); pospuesto marca duración continua de un solo evento:
+- **Durativo/continuativo** ("seguí navegando tres días", "sigue lloviendo"): numeral + **taur** (ya existente para conteo de eventos) **pospuesto al verbo**, en vez de antepuesto — la posición decide la lectura: antepuesto (*Noi taur ua aru ni*) cuenta ocasiones distintas ("dos veces"); pospuesto marca duración continua de un solo evento:
 
 > **Ua wira ni teru taur.** — "Estuve a la deriva tres mareas [días]." (duración de un evento continuo, no tres derivas distintas)
 > **E e noma teru taur.** — "Lleva tres mareas lloviendo." (progresivo + duración pospuesta = continuativo, "sigue lloviendo desde hace...")
@@ -517,20 +543,20 @@ Sistema de tres términos, marcado por partícula **pospuesta al final de la cl�
 
 | Evidencial | Marca | Origen | Ejemplo |
 |---|---|---|---|
-| **Directo / testigo** | *(sin marca)* | — default no marcado | **E aru Caelan.** — "Caelan navega." (lo viste) |
-| **Inferencial** | **vena** | *vena* (marca/señal tallada) — lo dedujiste de señales: humo, nubes, vuelo de gaviotas | **E aru Caelan vena.** — "Caelan navega, a juzgar por las señales." |
-| **Reportativo** | **vana** | *vana* (contar una historia, con carga de veracidad tradicional) — te lo contaron, no es mentira | **E aru Caelan vana.** — "Dicen que Caelan navega." |
+| **Directo / testigo** | *(sin marca)* | — default no marcado | **E aru Toleva.** — "Toleva navega." (lo viste) |
+| **Inferencial** | **vena** | *vena* (marca/señal tallada) — lo dedujiste de señales: humo, nubes, vuelo de gaviotas | **E aru Toleva vena.** — "Toleva navega, a juzgar por las señales." |
+| **Reportativo** | **vana** | *vana* (contar una historia, con carga de veracidad tradicional) — te lo contaron, no es mentira | **E aru Toleva vana.** — "Dicen que Toleva navega." |
 
 La negación no afecta al evidencial — queda fuera de su alcance por ir pospuesto, exactamente como ocurre en lenguas reales con evidenciales finales:
 
-> **Kena e aru Caelan vana.** — "No es cierto que Caelan navegue (según dicen)."
+> **Kena e aru Toleva vana.** — "No es cierto que Toleva navegue (según dicen)."
 
 **Fuente de *vana*:** el evidencial reportativo no distingue por sí solo entre tradición sagrada y rumor cotidiano — ambos son "te lo contaron". Cuando la distinción importa, se especifica la fuente con *loa* (ya establecido como origen), pospuesto al evidencial: **vana loa luavahn** ("dicen — de boca del *luavahn*", tradición con peso) frente a **vana loa vaha tei** ("dicen — por ahí, alguien dijo", chisme sin garantía). Sin *loa* explícito, *vana* queda ambiguo entre ambos — el mismo principio de no marcar de más que ya rige el resto del idioma.
 
 **Grado de certeza en el inferencial:** *vena* solo, neutral. Para intensificar o debilitar, se modula la propia partícula, no el verbo — reduplicación de acción (*aru-aru*) no es productiva en este idioma, así que la certeza se marca sobre *vena* misma, dentro del dominio productivo de partículas/cualidades:
 
-> **vena-vena** (reduplicación, inferencial fuerte): **E aru Caelan vena-vena.** — "Seguro que navega — las señales lo confirman sin duda."
-> **vena rohi** (*rohi*, ya posibilidad, pospuesto): **E aru Caelan vena rohi.** — "Quizás navega — las señales son ambiguas." *rohi* aquí modula la fuerza de la inferencia, no la del evento.
+> **vena-vena** (reduplicación, inferencial fuerte): **E aru Toleva vena-vena.** — "Seguro que navega — las señales lo confirman sin duda."
+> **vena rohi** (*rohi*, ya posibilidad, pospuesto): **E aru Toleva vena rohi.** — "Quizás navega — las señales son ambiguas." *rohi* aquí modula la fuerza de la inferencia, no la del evento.
 
 *Nota temática:* el contraste con Thamunrash es deliberado. Thamunrash prueba la verdad por escrito — su evidencial *rasha* es caligráfico, la escritura como prueba. Vaerakai la prueba por voz, señal y memoria del *luavahn* — un evidencial oral. Una civilización que firma contratos frente a una que teje memorias: los dos sistemas reflejan filosofías opuestas de qué hace que algo sea verdad (ver también la ambigüedad deliberada del *lua*, sección VI, como el equivalente visual/permanente de este mismo principio).
 
@@ -538,13 +564,13 @@ La negación no afecta al evidencial — queda fuera de su alcance por ir pospue
 
 *vana* no es solo evidencial pospuesto — también es verbo pleno ("hablar, contar una historia"), y como tal introduce cita: **vana** (TAM + verbo, posición inicial como cualquier otro verbo) + hablante + *mo* + cláusula citada, **verbatim**, sin desplazar los pronombres del hablante original. Cambiar la persona rompería justo lo que *vana* certifica — que estas son las palabras exactas, no una paráfrasis:
 
-> **Ua vana Caelan mo E aru ni.** — "Caelan dijo: 'navego'." (*ni* se mantiene — es la voz de Caelan reproducida, no adaptada)
+> **Ua vana Toleva mo E aru ni.** — "Toleva dijo: 'navego'." (*ni* se mantiene — es la voz de Toleva reproducida, no adaptada)
 
 El pronombre dentro de la cita se ancla al hablante que introduce *vana* inmediatamente antes — mismo principio de desambiguación por elemento adyacente que ya rige *na/loa/re/kena* (sección VIII). No hace falta repetir el evidencial *vana* pospuesto dentro de la cita: el verbo *vana* ya establece el marco reportativo, y duplicarlo es redundante.
 
 Si en cambio se quiere discurso **adaptado** (indirecto, no cita exacta), basta con usar otro verbo de conocimiento como matriz — *marau* en vez de *vana* — y ahí el pronombre sí se ajusta con naturalidad, porque deja de ser cita para ser afirmación propia:
 
-> **E marau ni mo e aru ia.** — "Sé que él navega." (adaptado — *ia*, ya no es la cita de Caelan, es tu conocimiento)
+> **E marau ni mo e aru ia.** — "Sé que él navega." (adaptado — *ia*, ya no es la cita de Toleva, es tu conocimiento)
 
 Dos verbos distintos, dos comportamientos de deixis — sin marca adicional. Coherente con el carácter oral de Taur Vahn: la palabra exacta importa tanto como el hecho mismo.
 
@@ -560,6 +586,8 @@ Estas dos partículas permiten apilar modificadores indefinidamente (cadenas de 
 **Agrupamiento de genitivos encadenados:** por defecto, *no* se agrupa a la derecha — cada genitivo se ata primero a lo que tiene inmediatamente después, mismo principio de cercanía que ya decide el orden de adjetivos y adjuntos. *kora no koravaara no ni* = *kora no (koravaara no ni)* = "el barco de mi capitán" (el capitán es mío; el barco es del capitán). Para forzar la lectura contraria ("el barco del capitán, que es mío"), se repite el sustantivo cabeza con una pausa breve — misma estrategia de repetición ya usada en otros puntos de ambigüedad potencial: **kora no koravaara, kora no ni** — lit. "el barco del capitán — [es] barco mío".
 
 El copula ("ser/estar") puede omitirse en enunciados simples de ubicación o identidad.
+
+**Obligatoriedad de *no*:** en posesión con sustantivo pleno (el poseído es un sustantivo léxico ordinario — *noa*, *kora*, *luara*...), *no* nunca se omite, ni siquiera cuando el poseedor es un pronombre: **noa no ni** ("mi pez"), nunca *noa ni*. Esto no es arbitrario: Vaerakai es aislante y VSO, sin marcas de caso ni concordancia — los roles gramaticales se deciden **solo por posición** y por las partículas dedicadas que conectan sustantivos. Si *no* fuera opcional, dos sustantivos yuxtapuestos (*noa ni*) serían indistinguibles de dos argumentos sueltos ocupando sus propios lugares de sujeto/objeto — la misma ambigüedad estructural que rompe una oración con varios argumentos alrededor. En una lengua con flexión, el resto de la morfología podría absorber esa ambigüedad; aquí no hay nada más que la absorba, así que la partícula no puede ser opcional sin generar lecturas dobles reales, no solo teóricas. **Única excepción, cerrada:** el modismo *X velu (Y)* del sistema emocional (sección "Emociones", *E iha velu ni* = "tengo miedo", lit. "mi corazón está frío") — ahí *velu* funciona como predicado compuesto fijo, no como posesión ordinaria, y el experimentador (pronombre o sustantivo pleno: *velu koravaara* = "el corazón del capitán") se yuxtapone directamente sin *no*. Al ser una clase cerrada y no productiva (no se generaliza a otros sustantivos de estado interno), no reintroduce la ambigüedad que la regla general evita en todos los demás casos.
 
 **Restrictiva vs. explicativa:** por defecto, sin pausa, *ta* es restrictiva — identifica cuál referente, fuertemente ligado al sustantivo, mismo principio de cercanía-vínculo-fuerte que ya rige todo el idioma. Una pausa breve antes de *ta* la vuelve explicativa — información añadida, no identificadora, más suelta:
 
@@ -604,7 +632,7 @@ No son formas en competencia: la primera es neutral, la segunda añade foco/sorp
 > **Ua aru toi, ko?** — "Navegaste, ¿verdad?"
 > **Kena ua noma, ko?** — "No llovió, ¿no?"
 
-**Respuestas elípticas:** una respuesta puede ser solo el elemento preguntado (**Caelan.**, respondiendo a *Ko e aru iwa?*) sin repetir el resto de la cláusula — pragmática conversacional libre, no una regla del idioma; la oración completa (**E aru Caelan.**) y la elidida son igual de correctas y no cambian de registro entre sí.
+**Respuestas elípticas:** una respuesta puede ser solo el elemento preguntado (**Toleva.**, respondiendo a *Ko e aru iwa?*) sin repetir el resto de la cláusula — pragmática conversacional libre, no una regla del idioma; la oración completa (**E aru Toleva.**) y la elidida son igual de correctas y no cambian de registro entre sí.
 
 **Ausencia deliberada de "cuál":** no existe interrogativo dedicado a la selección entre opciones conocidas — *oha* cubre tanto identidad abierta ("¿qué rompió la cerca?") como selección, resuelta por yuxtaposición directa de las opciones con *lei* ("o"), en vez de una palabra que las sustituya. Es del mismo tipo que "no hay palabra para dueño" (sección I): preguntar "cuál" ya presupone conocer las opciones, así que Vaerakai simplemente las nombra en vez de abstraerlas en un pronombre nuevo. Vista desde fuera —sobre todo desde Thamunrash, que sí case-marca la interrogación— esta construcción puede sonar "cruda" o poco económica; para un hablante nativo es composición ordinaria, el mismo *lei* de cualquier disyunción.
 
@@ -613,7 +641,7 @@ No son formas en competencia: la primera es neutral, la segunda añade foco/sorp
 
 ### Indefinidos y negativos (interrogativos multifuncionales)
 
-Cero partículas nuevas: los mismos seis interrogativos son multifuncionales según lo que los acompañe — coherente con un principio ya establecido en el idioma (*vaha/waha*, mutación suspendida): el contexto decide, la gramática no se complica. Fuera de pregunta (sin *ko*) son indefinidos; bajo negación (con *kena*) son concordancia negativa, igual que el español ("no vino *nadie*" — dos negaciones, un solo significado). Paralelo tipológico con el gaélico/galés, coherente con el resto de la sintaxis VSO.
+Cero partículas nuevas: los mismos seis interrogativos son multifuncionales según lo que los acompañe — coherente con un principio ya establecido en el idioma (*vaha/waha*, irregularidad lexicalizada fuera de los ejes productivos): el contexto decide, la gramática no se complica. Fuera de pregunta (sin *ko*) son indefinidos; bajo negación (con *kena*) son concordancia negativa, igual que el español ("no vino *nadie*" — dos negaciones, un solo significado). Paralelo tipológico con el gaélico/galés, coherente con el resto de la sintaxis VSO.
 
 | Forma | Sin *ko*/*kena* | Con *ko* | Con *kena* |
 |---|---|---|---|
@@ -641,7 +669,9 @@ Partícula **mei** ("si") al inicio de la cláusula condicional. La cláusula re
 
 **Condicional contrafactual** ("si hubiera... habría..."): sin partícula nueva, vía apilado de TAM dentro de la misma estructura *mei* — *ua ka* (pasado + futuro apilados) funciona como "habría [hecho]", el mismo principio de composicionalidad que ya rige el resto del idioma:
 
-> *Mei ua noma, ua ka kena aru ni.* — "Si hubiera llovido, no habríamos navegado."
+> *Mei ua noma, kena ua ka aru ni.* — "Si hubiera llovido, no habríamos navegado."
+
+**Nota de orden:** *kena* precede **todo** el bloque TAM, apilado o simple — nunca se inserta entre dos partículas de tiempo ya apiladas. El bloque *ua ka* se trata como una sola unidad para efectos de posición, igual que una partícula simple.
 
 **Consecuente omitido:** *mei* puede dejarse colgado sin cláusula resultante, dejando el resto implícito por contexto y entonación — pragmática libre, no una regla del idioma, igual que las respuestas elípticas: *Mei e noma...* ("Si llueve...") funciona igual de bien que la versión completa, sin marcador especial.
 
@@ -708,15 +738,15 @@ Para números entre veintenas: **korana ma ita** = 21, **korana ma vona** = 25, 
 
 ### Cuantificadores
 
-Tres raíces propias (*rota, moli, loni*); el resto reutiliza mecanismos ya existentes.
+Tres raíces nuevas (*rota, moli, loni*); el resto reutiliza mecanismos ya existentes.
 
 | Función | Forma | Origen | Ejemplo |
 |---|---|---|---|
 | **Todo/todos** (pronombre) | **wai iwa** (personas) / **wai oha** (cosas) | *wai* (plural) + indefinido ya existente | **E lana wai oha.** — "Todo está en calma." |
-| **Todo/entero** (adjetivo, pospuesto) | **rota** | — | **kora rota** — "el barco entero" |
+| **Todo/entero** (adjetivo, pospuesto) | **rota** *(nueva)* | — | **kora rota** — "el barco entero" |
 | **Cada** (distributivo) | reduplicación del sustantivo | extiende la reduplicación ya productiva a un cuarto dominio: sustantivos contables | **kora kora** — "cada barco" |
-| **Algunos/varios** | **moli**, pospuesta | — | **tuli moli** — "algunos perros" |
-| **Mucho** | **loni**, pospuesta | — | **noa loni** — "mucho pescado" |
+| **Algunos/varios** | **moli** *(nueva)*, pospuesta | — | **tuli moli** — "algunos perros" |
+| **Mucho** | **loni** *(nueva)*, pospuesta | — | **noa loni** — "mucho pescado" |
 | **Poco** | **kena loni** | mismo patrón que *kena lao* (comparativo de inferioridad) | **noa kena loni** — "poco pescado" |
 | **Cuánto/cuántos** | **ohavona** | *oha* (qué) + *vona* (mano/5, unidad de conteo base) | **Ko e ora noa ohavona?** — "¿Cuánto pescado hay?" |
 | **Ambos** | **noi rota** | *noi* (dos) + *rota* (totalidad, ya existente) — "los dos, completos como conjunto" | **E aru noi rota.** — "Ambos navegan." |
@@ -777,6 +807,8 @@ Tres raíces propias (*rota, moli, loni*); el resto reutiliza mecanismos ya exis
 | **matafena** | abuelo/a | mata (antes) + fena — "el padre/madre de antes" |
 | **teahina** | sobrino/a | tea + hina |
 | **hinahina** | nieto/a | hina + hina — "hijo de hijo" |
+| **tea noi** | gemelo/a | tea + noi ("dos") |
+| **tea mata** | hermano/a mayor | tea + mata ("antes") — mismo patrón que *matafena* |
 | **tavihu** | borracho (tavi + sufijo informal -hu) | — |
 
 *-hu* es un sufijo **coloquial/jocoso productivo**, no exclusivo de *tavihu* — puede aplicarse a otras raíces para dar un matiz "de costumbre graciosa/leve vicio" (ej. una raíz para "dormir" + *-hu* podría dar "dormilón").
@@ -785,22 +817,33 @@ Tres raíces propias (*rota, moli, loni*); el resto reutiliza mecanismos ya exis
 
 **Suegro/cuñado por perífrasis** (sin raíces nuevas): *fena no rohe* (progenitor de la pareja), *tea no rohe* (hermano/a de la pareja).
 
+### Amistad
+
+| Raíz | Significado | Composición |
+|---|---|---|
+| **waevaha** | amigo/a | wae ("cerca, junto a") + vaha ("persona") — "persona cercana" |
+
+Un vínculo distinto de los otros cuatro ya establecidos, por elección más que por circunstancia: **raovaha** (clan, por sangre), **korana** (tripulación, funcional/temporal), **maoravahn** (honor forjado al sobrevivir tormenta juntos), **rohe** (pareja de vida). *waevaha* es el único de los cinco que no depende de linaje, contrato, peligro compartido ni compromiso romántico — solo cercanía elegida. Grado de intensidad se resuelve con herramientas ya existentes (*loni*, intensificador moderado), sin necesitar una segunda raíz.
+
 ### Liderazgo y consejo
 
 | Raíz | Significado | Composición |
 |---|---|---|
 | **raovaara** | jefe de clan | raovaha + vaara — mismo patrón que *koravaara* (capitán) |
+| **taurvaara** | Jarl, jefe reconocido por todos los clanes (lit. "jefe de jefes") | taur + vaara — mismo sufijo que *raovaara*, extendido de un clan a toda la gente; ver sección III |
+| **Taurvaha** | la gente de la marea como un todo (identidad colectiva, no un clan de sangre) | taur + vaha — comparte raíz con *Taur Vahn* (nación); se usa con *taurvaara* |
 | **matavahn** | consejo de ancianos / anciano | mata + *vahn* arcaico — "los-antes del pueblo"; singular/plural por contexto |
 
 ### Escala de vergüenza/deshonra
 
-Tres niveles, sin inventar vocabulario adicional — más granular que el inglés (shame/dishonor/disgrace) reutilizando lo ya existente:
+Cuatro niveles, sin inventar vocabulario adicional más allá de lo ya establecido — más granular que el inglés (shame/dishonor/disgrace) reutilizando lo ya existente:
 
 | Nivel | Término | Tipo |
 |---|---|---|
 | Decepción leve, individual | **waha** | "ese tipo no aprende" — cotidiano, sin juicio formal |
 | Deshonra, juicio colectivo | **kowaivahn** | kowai (vergüenza individual) + *vahn* arcaico — el clan lo juzga, puede conllevar tareas reparadoras |
-| Tabú máximo, ruptura | **waorafahn** | traición silenciosa de un vínculo de *maoravahn* — casi nunca se dice |
+| Traidor/exiliado, grave pero decible | **waoravahn** | mutación simple de *maoravahn* (m→w) — título social fuerte, se puede nombrar en discurso normal |
+| Tabú máximo, ruptura | **waorafahn** | mutación en cascada de *maoravahn* (m→w, v→f) — traición silenciosa tan completa que ni la palabra se sostiene intacta; casi nunca se dice |
 
 ### Halagos (extensiones de vocabulario existente, sin raíces nuevas)
 
@@ -867,7 +910,7 @@ Ejemplos: *kewa fira* (zorro venenoso), *kewa nala* (zorro de camuflaje verde), 
 | **hewa** | arpón | caza de presas grandes (ballenas) |
 | **luanoa** | red de pesca | lua + noa, "tejido-pez" — se suma a *luara* (cuerda), *luavaer* (vela), *luakai* (patrón-clan) |
 
-El "Martillo de Marea" de Caelan tendría nombre propio: ***Rotu Taur***.
+El "Martillo de Marea" de Toleva tendría nombre propio: ***Rotu Taur***.
 
 ### Ropa y adornos
 
@@ -916,7 +959,7 @@ Raíz base: **lemi** = prenda, ropa (general). Mismo principio posicional que an
 
 | Vaerakai | Traducción | Lógica |
 |---|---|---|
-| **E isa velu (ni).** | Tengo miedo. | el miedo enfría — *isa* = frío |
+| **E iha velu (ni).** | Tengo miedo. | el miedo enfría — *iha* = frío |
 | **E pira velu (ni).** | Estoy alegre. | la alegría calienta — *pira* = calor (momentáneo) |
 | **E vaer velu (ni).** | Estoy furioso. | tormenta interior — *vaer-vaer velu* = furia extrema |
 | **E ehu velu (ni).** | Estoy triste. | vacío, marea baja — *ehu* |
@@ -924,7 +967,7 @@ Raíz base: **lemi** = prenda, ropa (general). Mismo principio posicional que an
 | **E raka velu (ni).** | Estoy sorprendido. | el corazón sube de golpe — *raka* |
 | **E kela velu (ni).** | Siento amor/cariño (duradero). | brasa que permanece — distinto de *pira* (llama momentánea): alegría es llama, amor es brasa |
 
-**kowai** (verbo estativo, raíz nueva) — "tener vergüenza", *E kowai ni*. Deliberadamente fuera del patrón *X velu*: la vergüenza es exposición ante otros, no clima interior — individual, no comunal (distinto del futuro escalón de "deshonra").
+**kowai** (verbo estativo, raíz nueva) — "tener vergüenza", *E kowai ni*. Deliberadamente fuera del patrón *X velu*: la vergüenza es exposición ante otros, no clima interior — individual, no comunal (distinto de **kowaivahn** y **waorafahn**, la escala de deshonra colectiva ya definida en "Escala de vergüenza/deshonra", sección X).
 
 Negación productiva: *E kena vaer velu ni* = "mi corazón no está en tormenta" (no estoy enojado).
 
@@ -960,7 +1003,7 @@ Negación productiva: *E kena vaer velu ni* = "mi corazón no está en tormenta"
 
 **Asar — sin raíz nueva:** *kela* (brasa) funciona como verbo por posición (V-S-O): **Ua kela ni noa.** = "Asé el pescado" (lit. "brasé yo pescado").
 
-**tamavahn** (tama + *vahn* arcaico) = banquete, comida compartida que reconcilia. Mismo patrón arcaico que *Taur Vahn* y *maoravahn* — "lo que pesa éticamente". Es la herramienta de liderazgo de Caelan: la sopa que nadie pidió pero resuelve la discusión antes de que empiece. Un *raovaha* puede "llamar a *tamavahn*" como forma de forzar reconciliación.
+**tamavahn** (tama + *vahn* arcaico) = banquete, comida compartida que reconcilia. Mismo patrón arcaico que *Taur Vahn* y *maoravahn* — "lo que pesa éticamente". Es la herramienta de liderazgo de Toleva: la sopa que nadie pidió pero resuelve la discusión antes de que empiece. Un *raovaha* puede "llamar a *tamavahn*" como forma de forzar reconciliación.
 
 ### Tiempo, marea, orientación y vientos
 
@@ -1012,6 +1055,12 @@ Dos raíces nuevas (*hena, loi*); saludo y despedida son enteramente reciclados,
 | **Gracias** | **E hena ni.** *(hena, nueva)* | "[yo] reconozco/agradezco" — verbo, sin cópula, patrón VS normal |
 | **Disculpa / lo siento** | **E loi ni.** *(loi, nueva)* | "[yo] lamento" |
 | **Por favor / ¿podrías...?** | **Ko voa toi mo...?** | el modal *voa* (poder/permiso) ya existente, en pregunta — cero vocabulario nuevo |
+
+**Saludo por momento del día:** *Ria!* + uno de los seis períodos del sistema horario (sección XIV) — sin vocabulario nuevo. **Ria rakalai!** = "buenos días", **Ria mehelai!** = "buenas tardes", **Ria lewataur!** = "buenas noches".
+
+**Buen provecho / brindis:** se reutiliza el exhortativo ya establecido (verbo inicial, sin TAM, sujeto pospuesto). **Tama nira!** = "¡comamos!" (buen provecho), **Tavi nira!** = "¡bebamos!" (brindis casual). Para un brindis con más peso ceremonial, se reutiliza **¡Tamavahn!** (la palabra ya existente para "banquete que reconcilia") como interjección aislada.
+
+No existe una fórmula fija para "bienvenido": la hospitalidad se expresa con la invitación a comer/beber (*Tama nira!*), no con una fórmula verbal separada — inventar una sería redundante con lo que la cultura ya hace.
 
 ### Diminutivos y aumentativos (sufijos productivos)
 
@@ -1117,7 +1166,7 @@ Orden: V-S-O-na-OI. *na* cubre tanto "a" (destinatario) como "para" (beneficiari
 
 **"Ni... ni":** cero partícula nueva — negación de cláusula (*kena* + TAM) con *lei* bajo su alcance da lectura "ni...ni", mismo principio de concordancia negativa que ya cubre los indefinidos (*oha* → *nada* bajo negación):
 
-> **Kena e aru Caelan lei Yukari.** — "Ni Caelan ni Yukari navegan." (lit. "no navegan Caelan o Yukari")
+> **Kena e aru Toleva lei Yukari.** — "Ni Toleva ni Yukari navegan." (lit. "no navegan Toleva o Yukari")
 
 **Ausencia deliberada de serialización verbal:** Vaerakai no encadena verbos sin coordinador ("fue-pescó" como un solo evento compuesto) — cada verbo lleva su propio conector explícito (*ma*, *mo*, o cláusula relativa con *ta*), nunca yuxtaposición desnuda. Es coherente con la prioridad general del idioma por la claridad analítica sobre la economía: en una lengua ya cargada de yuxtaposición en otros dominios (genitivos, relativas, adjuntos), añadir cadenas verbales sin marca aumentaría el riesgo de parseo ambiguo, justo lo que el idioma evita en todos los demás puntos.
 
@@ -1149,11 +1198,13 @@ Distintos de la subordinación de cláusula (*mo/ta*, que operan **dentro** de u
 
 **tae** — partícula de foco, pospuesta al elemento topicalizado. Lo "disloca" al frente de la oración sin alterar el orden VSO de la cláusula principal:
 
-> **Kora tae, ua mona ia.** — "El barco, se rompió." / "Fue el barco el que se rompió." (lit. "Barco-FOCO, [pasado] romper él/ella")
+> **Kora tae, ua mona.** — "El barco, se rompió." / "Fue el barco el que se rompió." (lit. "Barco-FOCO, [pasado] romper" — sujeto omitido, lectura pasiva/impersonal ya establecida en "Pasiva", más abajo)
+
+**Nota:** si se quisiera decir en cambio "en cuanto al barco, él/ella lo rompió" (agente explícito, tercera persona), *ia* sí tendría que aparecer como sujeto — *tae* topicaliza sin tocar el VSO de la cláusula principal, así que un sujeto expreso ahí siempre se lee como argumento normal, nunca como el propio elemento topicalizado resumido.
 
 **pona ma** ("después + y") — foco contrastivo entre cláusulas, "en cambio / por su parte":
 
-> **E aru Caelan. Pona ma, kena e aru Yukari.** — "Caelan navega. En cambio, Yukari no navega."
+> **E aru Toleva. Pona ma, kena e aru Yukari.** — "Toleva navega. En cambio, Yukari no navega."
 
 Reutiliza *pona* (después/atrás) + *ma* (y) — el "siguiente elemento en otro orden", sin crear ambigüedad con *lei* (o).
 
@@ -1163,15 +1214,15 @@ Distinta de la negación de cláusula (*kena* + TAM, que niega el evento entero:
 
 Estructura en dos partes: **[kena + X + tae]** (constituyente dislocado, negado, focalizado — fuera de la cláusula nuclear) **, [TAM + verbo...]** (cláusula principal, VSO intacto, TAM primero como siempre).
 
-> **Kena Caelan tae, ua aru Yukari.** — "No fue Caelan [quien navegó] — fue Yukari."
+> **Kena Toleva tae, ua aru Yukari.** — "No fue Toleva [quien navegó] — fue Yukari."
 > **Kena kai tae, ua aru ia — kaiua.** — "No fue en mar abierto — navegó en el abismo."
-> **Kena noa tae, ua tama Caelan — kovi.** — "No fue pescado lo que comió Caelan — fue marisco."
+> **Kena noa tae, ua tama Toleva — kovi.** — "No fue pescado lo que comió Toleva — fue marisco."
 
 Esto también resuelve, de forma gratuita, la estructura "no X, sino Y".
 
-**Regla prosódica obligatoria:** pausa breve tras *tae*. Sin ella, la oración es ambigua entre foco negado y una lectura de tema suelto ("Caelan, en cuanto a él..."). Dado que la prosodia por defecto del idioma es legato (sección II), esta pausa es la única ruptura de cadencia permitida por una razón puramente gramatical, y debe marcarse siempre que se use esta construcción.
+**Regla prosódica obligatoria:** pausa breve tras *tae*. Sin ella, la oración es ambigua entre foco negado y una lectura de tema suelto ("Toleva, en cuanto a él..."). Dado que la prosodia por defecto del idioma es legato (sección II), esta pausa es la única ruptura de cadencia permitida por una razón puramente gramatical, y debe marcarse siempre que se use esta construcción.
 
-**Límite reconocido:** la estructura no cubre sustitución del *verbo* mismo ("no navegó, comió") — eso se resuelve con dos oraciones simples, como en la mayoría de las lenguas naturales: *Kena e aru Caelan. Ua tama Caelan.*
+**Límite reconocido:** la estructura no cubre sustitución del *verbo* mismo ("no navegó, comió") — eso se resuelve con dos oraciones simples, como en la mayoría de las lenguas naturales: *Kena e aru Toleva. Ua tama Toleva.*
 
 ### Subordinación: *ta* vs *mo*
 
@@ -1209,7 +1260,7 @@ Extienden el patrón ya productivo de *mata mo* ("antes de que") y *pona mo* ("d
 | Causal ("porque") | **loa mo** | *loa* (origen/desde) + *mo* | **Kena e aru ni loa mo e ora maora.** — "No navegamos porque hay tormenta." |
 | Final ("para que") | **na mo** | *na* (dativo) + *mo* | **E hira ni tuli na mo ka lana ia.** — "Cuido al perro para que esté tranquilo." |
 | Consecutiva ("así que") | **re mo** | *re* (hacia) + *mo* | **Ua ora maora re mo kena e aru nira.** — "Hubo tormenta, así que no navegamos." |
-| Concesiva ("aunque") | **faer mo** | *faer* (viento en contra) + *mo* | **E aru Caelan faer mo e ora maora.** — "Caelan navega aunque hay tormenta." |
+| Concesiva ("aunque") | **faer mo** | *faer* (viento en contra) + *mo* | **E aru Toleva faer mo e ora maora.** — "Toleva navega aunque hay tormenta." |
 
 *loa mo* queda deliberadamente ambiguo entre "porque" y "desde que" (causal/temporal) — como el "since" inglés o el "ya que" español. Se deja así, como *feature* no *bug*, coherente con el principio "el contexto decide, no la gramática" (mutación suspendida, sección III).
 
@@ -1273,7 +1324,7 @@ La interjección **va!** (ya existente, "llamar la atención") antepuesta a una 
 
 **Conteo de eventos ("N veces"):** *taur* también funciona como sustantivo contable de ocurrencia — numeral antepuesto, mismo orden que cualquier numeral con sustantivo (*ita noa* = "un pez"), en la misma posición inicial que *wai taur* y *taur moli*:
 
-> **Noi taur e aru ni.** — "Navegué dos veces."
+> **Noi taur ua aru ni.** — "Navegué dos veces."
 > **Teru taur ua mona ia rama.** — "Rompió la cerca tres veces." (sujeto *ia* explícito — sin él, la regla de pasiva ya establecida leería la oración como agentless)
 
 ### Causativo
@@ -1286,7 +1337,7 @@ Sin morfología nueva: **atu** (dar) + *mo* + cláusula:
 
 No hay verbo soporte fijo ("hacer") para convertir sustantivos en predicados — se generaliza el mismo principio que ya rige adjetivos (sustantivos reutilizados sin clase gramatical separada, sección VIII): cualquier sustantivo puede ocupar el slot verbal, justo tras TAM, y leerse como "producir/actuar como [sustantivo]". El contexto fija la lectura exacta (causativa, performativa o metafórica), igual que decide entre lecturas de *loa mo* o de los indefinidos:
 
-> **E maora ni.** — "Provoco tormenta." / en sentido figurado, "estallo en furia" (*maora*, ya cargado simbólicamente de peligro — ver colores, sección XIII).
+> **E maora ni.** — "Provoco tormenta." / en sentido figurado, "estallo en furia" (*maora*, ya cargado simbólicamente de peligro — ver colores, sección III).
 
 No compite con el compuesto nominal ya existente (*kora vaer* = "barco-tormenta"): ese patrón opera **dentro** del sintagma nominal, pospuesto a un sustantivo cabeza; la verbalización ocupa el slot verbal de la cláusula, inmediatamente tras TAM — posiciones distintas, sin ambigüedad.
 
@@ -1311,7 +1362,7 @@ Sin partícula: el nombre solo, dicho directamente. Llamar la atención de algui
 
 **"Hasta que":** sin partícula nueva — *taime* + negación da "mientras no", que cubre "hasta que" por extensión (mismo tipo de perífrasis que ya usa el español coloquial). Queda ambiguo entre lectura durativa ("mientras no...") y terminativa ("hasta que...") — deliberado, resuelto por contexto, mismo principio que ya rige *loa mo* y *vana*:
 
-> **Taime kena ua aru Caelan, ua ora maora.** — "Hasta que Caelan navegó, hubo tormenta." / "Mientras Caelan no navegaba, hubo tormenta."
+> **Taime kena ua aru Toleva, ua ora maora.** — "Hasta que Toleva navegó, hubo tormenta." / "Mientras Toleva no navegaba, hubo tormenta."
 
 ### Preguntas indirectas
 
@@ -1322,7 +1373,7 @@ Se forman con *mo* + la pregunta en orden directo (sin inversión); el interroga
 
 **Polar indirecta ("si... o no"):** extiende la misma lógica un paso más — así como el interrogativo de contenido ocupa el frente de *su propia* subcláusula (no el de la oración entera), *ko* hace lo mismo: cada cláusula, principal o subordinada, tiene su propio frente gramatical. *ko* reaparece al inicio de la subcláusula de *mo*, sin romper la regla de que *ko* va siempre al inicio de la cláusula en la que opera:
 
-> **Kena e marau ni mo ko ua aru Caelan.** — "No sé si Caelan navegó."
+> **Kena e marau ni mo ko ua aru Toleva.** — "No sé si Toleva navegó."
 
 ### Relativas con preposición
 
@@ -1349,13 +1400,13 @@ La reduplicación tiene productividad **limitada por categoría**, no por lista 
 > **Kena ka tavi ni wona no kela.**
 > "Yo no beberé la copa del fuego."
 
-> **Ua mona rama amavaha no hina no tea tavihu no ama no ama no tea ta vaha mau tuli ta ua hou mira ta ua vela noa no koravaara.**
+> **Ua mona amavaha no hina no tea tavihu no ama no ama no tea ta vaha mau tuli ta ua hou mira ta ua vela noa no koravaara rama.**
 > "El primo del hijo del hermano borracho del tío de la tía de la hermana que es dueña del perro que ladró a la gaviota que robó el pescado del capitán rompió la cerca."
 
 > **E luara ana mahe.**
 > "La cuerda está bajo el mástil." (copula omitido)
 
-> **Ko ua aru Caelan?** — "¿Navegó Caelan?"
+> **Ko ua aru Toleva?** — "¿Navegó Toleva?"
 > **Ko ua mona oha rama?** — "¿Qué rompió la cerca?" (forma neutral — ver Sección VIII para la variante enfática *oha ta ua mona rama?*)
 
 > **Mei e noma, kena ka aru ni.** — "Si llueve, no navegaremos."
@@ -1372,13 +1423,13 @@ La reduplicación tiene productividad **limitada por categoría**, no por lista 
 > **Ua lehi ia.** — "Murió / está muerto (resultado vigente)."
 > **E lehi ia.** — "Está muriendo."
 > **E ora wai noa iri kai.** — "Hay peces en el mar."
-> **E rohea Caelan ve Yukari.** — "Caelan está en pareja con Yukari."
+> **E rohea Toleva ve Yukari.** — "Toleva está en pareja con Yukari."
 > **E hira nira lua.** — "Nos cuidamos mutuamente."
 > **Ua aru ni loa hel re kai.** — "Navegué desde la bahía hacia el mar."
 
 > **Kelalai, e raka taur, e voa ni mo ka tehe.** — "En el amanecer, con la marea subiendo, puedo recolectar."
 > **Ka aru ni kaire, loa vaer.** — "Navegaré hacia mar abierto, a barlovento."
-> **Ko ua aru Caelan?** — "¿Navegó Caelan?" / **Ua.** — "Sí." / **Kena ua.** — "No."
+> **Ko ua aru Toleva?** — "¿Navegó Toleva?" / **Ua.** — "Sí." / **Kena ua.** — "No."
 > **Ua taur, e ora maora; lai tei, e lana kai.** — "Ayer hubo tormenta; hoy el mar está en calma."
 
 ---
@@ -1407,16 +1458,16 @@ Los estados corporales son verbos, no adjetivos con cópula. La distinción aspe
 | Vaerakai | Significado |
 |---|---|
 | **lehi** | morir / estar muerto |
-| **siru** | estar enfermo |
-| **isa** | tener frío |
+| **hiru** | estar enfermo |
+| **iha** | tener frío |
 | **pira** | tener calor |
 
 | Forma | Matiz |
 |---|---|
 | **E lehi ia.** | Está muriendo (proceso en curso). |
 | **Ua lehi ia.** | Murió y el resultado sigue vigente: está muerto. |
-| **E siru ia.** | Está enfermo ahora. |
-| **E isa ni.** | Tengo frío. |
+| **E hiru ia.** | Está enfermo ahora. |
+| **E iha ni.** | Tengo frío. |
 
 **Negación en pasado (regla general):** *Kena ua* + predicado cubre "no [evento] pasó", "no estaba/era [estado]" y "no estaba [en curso]" por igual — no existe doble partícula bajo negación (*kena ua e...*); el contexto resuelve la ambigüedad entre las tres lecturas. Esto aplica a cualquier predicación con *ua* (verbos estativos como *lehi*, predicación no verbal como *Kena ua kora ren* = "el barco no era/fue rojo", y el progresivo pasado *ua e* recién declarado arriba). La afirmativa distingue tres formas (*ua*, *ua e*, predicación estativa); la negativa las aplana en una sola — mismo principio de "la negación aplana matices, el contexto resuelve" que ya rige otros dominios del idioma.
 
@@ -1431,7 +1482,7 @@ La partícula TAM ocupa siempre la **primera posición de la cláusula**, sin ex
 | **rohe** | pareja, compañero/a de vida |
 | **rohea** | estar en pareja (verbo estativo) |
 
-- *rohea* usa **ve** ("con"), no *na* (destinatario): **E rohea ia ve Caelan.** — "Está en pareja con Caelan."
+- *rohea* usa **ve** ("con"), no *na* (destinatario): **E rohea ia ve Toleva.** — "Está en pareja con Toleva."
 - "Soltero" no existe: se expresa por negación — **Kena e rohea ia.**
 - "Tener hijos" reutiliza *mau* (sostener): **E mau ia hina.** — "Tiene hijos." La paternidad como responsabilidad activa, no estado legal.
 
@@ -1495,7 +1546,7 @@ Todos los modales usan *mo* para introducir la cláusula subordinada:
 
 *tovea* = debo porque hay vínculo. *kemma* = debo porque alguien escribió algo. El mismo concepto, dos mundos distintos.
 
-**Optativo impersonal vs. desiderativo personal:** *hia + mo* siempre implica un deseo *de alguien* ("quiero que llueva") — coherente con la filosofía del idioma de que todo deseo es relacional. Para un optativo sin agente de deseo expresado ("ojalá llueva", sin implicar que alguien específico lo desee), se reutiliza **rohi** sin *hia*: **Rohi ka noma.** cubre tanto "quizás llueva" (posibilidad epistémica) como "ojalá llueva" (deseo impersonal) — el contexto distingue, igual que ya ocurre con *vaha/waha* y los indefinidos negativos.
+**Optativo impersonal vs. desiderativo personal:** *hia + mo* siempre implica un deseo *de alguien* ("quiero que llueva") — coherente con la filosofía del idioma de que todo deseo es relacional. Para un optativo sin agente de deseo expresado ("ojalá llueva", sin implicar que alguien específico lo desee), se reutiliza **rohi** sin *hia*: **Rohi ka noma.** cubre tanto "quizás llueva" (posibilidad epistémica) como "ojalá llueva" (deseo impersonal) — el contexto distingue, igual que ya ocurre con *vaha/waha* (irregularidad lexicalizada) y los indefinidos negativos.
 
 **Jussivo (mandato/deseo sobre tercera persona) — formalización, sin gramática nueva:** *hia + mo* con sujeto de tercera persona en la subcláusula ya cubre "que él navegue" como categoría funcional propia, no solo como caso particular del desiderativo personal — se declara aquí como su propio nicho de uso, sin partícula dedicada:
 
@@ -1575,7 +1626,7 @@ El posesivo con *no* se coloca **tras el adjetivo, antes de la relativa** — no
 |---|---|
 | **wai kora tei ren no ni ta ua mona** | estos barcos rojos míos que se rompieron |
 | **tuli tei moru** | este perro negro |
-| **kora ue huai no Caelan** | ese barco blanco de Caelan |
+| **kora ue huai no Toleva** | ese barco blanco de Toleva |
 | **luara tei no koravaara ta ua mona** | esta cuerda del capitán que se rompió |
 
 ### Reflexivos y recíprocos
@@ -1682,13 +1733,13 @@ Con esto, *maraukai* queda lleno de contenido: combina *taur* (marea) + periodo 
 | **taur noi loa** | hace dos días | "dos-ciclos desde" |
 | **taur noi re** | en dos días | "dos-ciclos hacia" |
 
-*loa* y *re* funcionan tanto para espacio como para tiempo — el mismo eje mental para ambos. "Año" queda pendiente hasta definir el calendario lunar (meses).
+*loa* y *re* funcionan tanto para espacio como para tiempo — el mismo eje mental para ambos. "Año" ya está resuelto como *taurlewa* — ver sección "Calendario", más abajo.
 
 ### Sí / No
 
 Sin partículas genéricas: se responde repitiendo (o negando) la partícula TAM/predicado de la pregunta — patrón céltico, nada se afirma/niega en abstracto:
 
-> **Ko ua aru Caelan?** — "¿Navegó Caelan?"
+> **Ko ua aru Toleva?** — "¿Navegó Toleva?"
 > **Ua.** — "Sí." / **Kena ua.** — "No."
 
 > **Ko e kora ren?** — "¿Es rojo el barco?"
@@ -1700,7 +1751,7 @@ Para afirmación informal/interjección (acuerdo casual): **ea** — "sí, claro
 
 **"De hecho" (corrección contrastiva):** *ea* antepuesto a una cláusula completa, no aislado — mismo patrón ya establecido para el mirativo *va!* (interjección + pausa + cláusula con su propia TAM, sin ocupar el slot de TAM). Marca afirmación que corrige una suposición previa, un nicho distinto de *Ta,* (es decir, aclara) y *Loa,* (por lo tanto, concluye):
 
-> **Ea, e aru Caelan.** — "De hecho, Caelan sí navega." (contradice algo asumido antes)
+> **Ea, e aru Toleva.** — "De hecho, Toleva sí navega." (contradice algo asumido antes)
 
 ### Calendario (básico, sin compromiso astronómico)
 
@@ -1788,12 +1839,13 @@ Primer texto poético extenso compuesto en Vaerakai — canción/lamento sobre u
 > e lana kai tei, tamavahn.
 > Vaer mau, vaer mau, vaer mau.
 
-**Traducción aproximada:** "Zarpamos desde el mar, el barco ancló en la bahía. Asaremos este pescado, pescaremos y beberemos cerveza. // El capitán come sopa, el capitán bebe cerveza. Su corazón está en paz, y no sabe nada. // Los hijos roban un poco de sopa, roban un poco de cerveza, roban un poco de pescado-tiburón, y ladran como perro, y ladran a la gaviota. // El capitán observa — su corazón no está en calma. La marea de su corazón sube, su corazón está en tormenta extrema. Lo que come el capitán, lo que bebe el capitán, lo que el capitán observa — este pez — el capitán no sabe nada. // Él robó mi pez, mi corazón se enfurece. Yo robé su pez, mi corazón se alegra. Él rompió lo mío, yo rompí lo suyo. Nuestro corazón se alegra: banquete de reconciliación, honor de tormenta compartido. // El capitán dijo que los hijos no deben robar, el capitán dijo que los hijos no deben comer [sin compartir]. // Y sabemos que el capitán no sabe nada, y sabemos que el capitán no ve este pez. // Ay, ay — buen viento, capitán. Buen viento, buen viento. // Nuestro corazón se alegra, con toda la fuerza de la marea, comer y beber, banquete de reconciliación. Este pez está en peligro extremo dentro de la bahía, cantamos, cantamos. Nuestro corazón ama, siempre, este mar en calma, banquete de reconciliación. Buen viento, buen viento, buen viento."
+**Traducción aproximada:** "Zarpamos desde el mar, el barco ancló en la bahía. Asaremos este pescado, comeremos y beberemos cerveza. // El capitán come sopa, el capitán bebe cerveza. Su corazón está en paz, y no sabe nada. // Los hijos roban un poco de sopa, roban un poco de cerveza, roban un poco de pescado-tiburón, y le ladran a mi/su perro querido, y le ladran a la gaviota. // El capitán observa — su corazón no está en calma. La marea de su corazón sube, su corazón está en tormenta extrema. Lo que come el capitán, lo que bebe el capitán, lo que el capitán observa — este pez — el capitán no sabe nada. // Él robó mi pez, mi corazón se enfurece. Yo robé su pez, mi corazón se alegra. Él rompió lo mío, yo rompí lo suyo. Nuestro corazón se alegra: banquete de reconciliación, honor de tormenta compartido. // El capitán dijo que los hijos no deben robar, el capitán dijo que los hijos no deben comer [sin compartir]. // Y sabemos que el capitán no sabe nada, y sabemos que el capitán no ve este pez. // Ay, ay — buen viento, capitán. Buen viento, buen viento. // Nuestro corazón se alegra, con toda la fuerza de la marea, comer y beber, banquete de reconciliación. Este pez destaca, es excepcional, dentro de la bahía, cantamos, cantamos. Nuestro corazón ama, siempre, este mar en calma, banquete de reconciliación. Buen viento, buen viento, buen viento."
 
 **Notas de lectura — licencias líricas vs. gramática de prosa:**
 
-- **Genitivo:** *no* nunca se omite en posesión con sustantivo pleno (sección VIII); de ahí *noa no ni / noa no ia*, no *noa ni / noa ia*. La omisión no es una licencia lírica, sino un error de gramática.
-- ***vana* simple, no doblado:** el evidencial *vana* dentro de la propia cita es redundante con el verbo matriz *vana*, que ya marca el registro reportativo; aquí se usa una sola marca. La versión doblada, sin embargo, es defendible como intensificación litúrgica deliberada — una forma de dar peso ritual a una cita, análoga a repetir "dijo, de verdad dijo" — y queda como variante aceptable en registro oral solemne, no como error.
+- **Genitivo corregido:** el borrador original omitía *no* en *noa ni / noa ia* ("mi pez" / "su pez") — corregido aquí a *noa no ni / noa no ia*, siguiendo la regla de que *no* nunca se omite en posesión con sustantivo pleno, salvo el modismo cerrado de *velu* (sección VIII, "Obligatoriedad de *no*"). Este era el único error real del borrador, no una licencia.
+- ***thuli*, no *tuli*, en "le ladran al perro":** la línea usa deliberadamente la forma mutada (cercanía/afecto, sección III) — no es un perro cualquiera, es el perro querido de alguien, y los hijos traviesos le ladran en son de burla. Perderse esta mutación en la traducción borraría el único indicio de que hay una persona específica (dueña del perro) afectada por la travesura, no solo un animal genérico.
+- ***vana* simple, no doblado:** el borrador repetía el evidencial *vana* dentro de la propia cita (*mo kena e vela hina vana*), redundante con el verbo matriz *vana* que ya marca el registro reportativo (sección de Discurso referido). Se simplificó a una sola marca; la versión doblada, sin embargo, es defendible como intensificación litúrgica deliberada — una forma de dar peso ritual a una cita, análoga a repetir "dijo, de verdad dijo" — y queda como variante aceptable en registro oral solemne, no como error.
 - ***tama ma tavi, tamavahn.* — verbos sin TAM, licencia poética consciente:** en prosa esto exigiría *mo tama ma mo tavi* (nominalización) o un TAM explícito. En verso, la elisión de partículas gramaticales por ritmo es aceptada — mismo fenómeno que "pa'" por "para" en canciones en español: no es error, es registro. No se recomienda en prosa formal ni en habla cotidiana.
 - ***Oha ta e kira koravaara, noa tei* — aposición, no doble objeto:** la coma marca que *noa tei* reformula lo que *oha* ya nombra ("lo que el capitán observa — este pez"), no un segundo objeto compitiendo por el mismo slot. Sin la pausa, la lectura se vuelve ambigua — vale como recordatorio de que la aposición explicativa (sección VIII) también aplica fuera de las relativas con *ta*.
 
@@ -1801,14 +1853,15 @@ Primer texto poético extenso compuesto en Vaerakai — canción/lamento sobre u
 
 ## XVII. Pendientes / próximos pasos
 
-Este documento es una fotografía del estado actual, no un cierre: la lengua sigue creciendo y estos puntos se irán resolviendo en versiones posteriores.
-
 **Huecos escritos identificados (Venakowa), aún sin resolver:**
 
 - **Notación numérica compacta** — sin glifos de tally/conteo para cargas, tripulación o comercio; los números solo se dicen como palabras.
 
-**Otros pendientes:**
+**Resuelto (Duodécima pasada):** límite de palabra (espacio en blanco), pausa gramatical escrita (glotal duplicado), punto final/de episodio (**┼**) y coma de enumeración (**├**) — ver sección V, "Venakowa — puntuación". **┤** queda reservado sin uso definido.
+
+**Otros pendientes (sin cambio):**
 
 - Elemento espiritual/divino más allá de los Tetrarcas: apartado cultural aparte, no lingüístico.
 - Diccionario inverso (español → Vaerakai) una vez el vocabulario crezca más.
 - Proverbios/dichos marineros (baja prioridad, para pulir).
+- **Nombres propios de personajes:** la convención de formación ya quedó resuelta (ver sección III: nombre + *no hina* [progenitor] + *no* [raovaha]), y el nombre de ejemplo genérico de la gramática se reemplazó de *Caelan* a *Toleva*. Lo que sigue pendiente es decidir el nombre propio definitivo del Jarl del Mar de Bruma (y de otros personajes nombrados con nombres que no encajan en la fonología de Venakowa), que el usuario prefiere resolver más adelante.
