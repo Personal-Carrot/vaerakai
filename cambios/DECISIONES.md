@@ -55,7 +55,7 @@ El inventario fonético de Venakowa no incluye /c/ (el sonido /k/ ya lo cubre), 
 
 **Huecos escritos identificados (Venakowa), aún sin resolver:**
 
-- **Notación numérica compacta** — sin glifos de tally/conteo para cargas, tripulación o comercio; los números solo se dicen como palabras.
+- ~~Notación numérica compacta~~ — **Resuelto en v5.11.4**: cuenta de mano y de tripulación en Venakowa (sección V de la gramática).
 
 **Resuelto (Duodécima pasada):** límite de palabra (espacio en blanco), pausa gramatical escrita (glotal duplicado), punto final/de episodio (**┼**) y coma de enumeración (**├**) — ver sección V, "Venakowa — puntuación". **┤** queda reservado sin uso definido.
 

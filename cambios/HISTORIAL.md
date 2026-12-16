@@ -1,5 +1,11 @@
 # Historial de cambios — Vaerakai
 
+## v5.11.4 — numeración en Venakowa (2026-12-16)
+
+- Añade la numeración de Venakowa: cuenta de mano (5) y de tripulación (20), con cuerda de cuenta, cortes, mano cerrada por diagonal, caja (20) y caja dentro de caja (400). Incluye la lámina [`escritura/venakowa_numeros.svg`](../escritura/venakowa_numeros.svg).
+- Incorpora correcciones y aclaraciones menores del borrador de trabajo: ejemplos de TAM y pronombres, nota de *vena taur*, referencia cruzada de sección y redacción puntual.
+- Sin cambios en la fonología ni en la morfología central de la lengua.
+
 ## v5.11.3 — préstamo *foran* (2026-12-13)
 
 - Sustituye el préstamo *paiura* («parjure», ajeno a Ravun Nadhe) por ***foran***, de *Voran* («juramento») + la mutación vaerakai v→f (ajenidad/hostilidad), el mismo eje que *vana* → *fana*.
@@ -52,6 +58,5 @@ El documento completo está en [`GRAMATICA.md`](../GRAMATICA.md).
 Los pendientes detallados y su estado viven en [`DECISIONES.md`](DECISIONES.md).
 
 - Diccionario y glosario completos en `referencia/`.
-- Notación numérica compacta en Venakowa.
 - Más textos de ejemplo traducidos.
 - Proverbios y dichos marineros.
